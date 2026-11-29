@@ -366,3 +366,4 @@
 {"ts":1795903905,"ist":"2026-11-29 03:41","mode":"news","state":"CONFIRMED","gate":"OK","last_candle":"2026-11-27","requested":508,"received":507,"rejected":3,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
 {"ts":1795906229,"ist":"2026-11-29 04:20","mode":"news","state":"CONFIRMED","gate":"OK","last_candle":"2026-11-27","requested":508,"received":507,"rejected":3,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
 {"ts":1795924061,"ist":"2026-11-29 09:17","mode":"news","state":"CONFIRMED","gate":"OK","last_candle":"2026-11-27","requested":508,"received":507,"rejected":3,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
+{"ts":1795954505,"ist":"2026-11-29 17:45","mode":"news","state":"CONFIRMED","gate":"OK","last_candle":"2026-11-27","requested":508,"received":507,"rejected":3,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
