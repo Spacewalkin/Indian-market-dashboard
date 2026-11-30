@@ -369,3 +369,4 @@
 {"ts":1795954505,"ist":"2026-11-29 17:45","mode":"news","state":"CONFIRMED","gate":"OK","last_candle":"2026-11-27","requested":508,"received":507,"rejected":3,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
 {"ts":1795990354,"ist":"2026-11-30 03:42","mode":"preopen","state":"CONFIRMED","gate":"OK","last_candle":"2026-11-27","requested":508,"received":507,"rejected":3,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
 {"ts":1795993899,"ist":"2026-11-30 04:41","mode":"preopen","state":"CONFIRMED","gate":"OK","last_candle":"2026-11-27","requested":508,"received":507,"rejected":3,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
+{"ts":1796012304,"ist":"2026-11-30 09:48","mode":"news","state":"STALE","gate":"BLOCKED","last_candle":"2026-11-27","requested":508,"received":507,"rejected":3,"used":504,"segments_skipped":["Chemicals"],"problems":["latest candle is 27 Nov 2026 but 30 Nov 2026 was expected (normal if today is an NSE holiday)"]}
