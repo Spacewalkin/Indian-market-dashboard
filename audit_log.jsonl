@@ -416,3 +416,4 @@
 {"ts":1796676869,"ist":"2026-12-08 02:24","mode":"preopen","state":"CONFIRMED","gate":"OK","last_candle":"2026-12-07","requested":507,"received":506,"rejected":2,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
 {"ts":1796678985,"ist":"2026-12-08 02:59","mode":"preopen","state":"CONFIRMED","gate":"OK","last_candle":"2026-12-07","requested":507,"received":506,"rejected":2,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
 {"ts":1796708629,"ist":"2026-12-08 11:13","mode":"news","state":"STALE","gate":"BLOCKED","last_candle":"2026-12-07","requested":507,"received":506,"rejected":2,"used":504,"segments_skipped":["Chemicals"],"problems":["latest candle is 07 Dec 2026 but 08 Dec 2026 was expected (normal if today is an NSE holiday)"]}
+{"ts":1796744880,"ist":"2026-12-08 21:18","mode":"full","state":"CONFIRMED","gate":"OK","last_candle":"2026-12-08","requested":507,"received":506,"rejected":2,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
