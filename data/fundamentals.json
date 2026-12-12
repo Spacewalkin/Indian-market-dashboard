@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T13:43:51+00:00",
+  "generated_at": "2026-12-12T20:04:03+00:00",
   "scanned": 501,
-  "passed": 20,
+  "passed": 21,
   "data_missing": 314,
   "picks": [
     {
@@ -18,17 +18,21 @@
       "opm_year_ago": 34.73,
       "cfo_to_pat": 1.05,
       "debt_equity": 0.06,
-      "price": 1683.7,
-      "pct_from_52w_high": 0.04,
+      "price": 1582.9,
+      "pct_from_52w_high": 8.29,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Why is GE Shipping buying its own stock instead of new ships with its Iran war windfall? - Livemint",
-          "LiveLawBiz Arbitration Cases Monthly Digest: November 2026 - LiveLawBiz"
+          "Nalanda Capital sells 1.4% stake in Great Eastern Shipping for Rs 190 crore - Maritime Gateway",
+          "Great Eastern Shipping completes Rs 735.61 crore buyback - Multibagg AI",
+          "Great Eastern Shipping Company Closes ₹735.61 Crore Buyback - Multibagg AI"
         ],
-        "positive": [],
+        "positive": [
+          "buyback",
+          "dividend"
+        ],
         "negative": []
       }
     },
@@ -46,23 +50,21 @@
       "opm_year_ago": 7.68,
       "cfo_to_pat": 3.38,
       "debt_equity": 0.35,
-      "price": 720.0,
-      "pct_from_52w_high": 3.27,
+      "price": 716.15,
+      "pct_from_52w_high": 3.79,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Lenskart shares fall as Rs 1,850-crore block deal takes place; SoftBank likely seller - Moneycontrol.com",
-          "LENSKART SOLUTIONS LTD Share Price Within 2% of 52W High - Univest",
-          "Lenskart, Paytm, Meesho set for $593 million block deals as investors cash in - Livemint"
+          "Lenskart Solutions Limited (LENSKART.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+          "Lenskart Share Price - Upstox",
+          "SoftBank, BAT Headline $1.5 Billion Equity Deal Boom in India - Bloomberg"
         ],
         "positive": [
           "deal"
         ],
-        "negative": [
-          "downgrade"
-        ]
+        "negative": []
       }
     },
     {
@@ -79,21 +81,23 @@
       "opm_year_ago": 3.4,
       "cfo_to_pat": 3.73,
       "debt_equity": 0.86,
-      "price": 355.05,
-      "pct_from_52w_high": 2.78,
+      "price": 376.5,
+      "pct_from_52w_high": 1.28,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "FSN E-Commerce Ventures Completes 82% Simply Nam Acquisition - Multibagg AI",
-          "FSN E-Commerce Ventures Ltd. (NYKAA) Share Price Rises 2.27% to Rs 360 - Univest",
-          "Nykaa completes acquisition of 82% stake in Simply Nam Beauty - scanx.trade"
+          "Nykaa Share Price Update: FSN E-Commerce Ventures Gains - Univest",
+          "Nykaa completes acquisition of 82% stake in Simply Nam Beauty - scanx.trade",
+          "Primer: Nykaa (NYKAA IN) - Dec 2026 - Smartkarma"
         ],
         "positive": [
           "acquisition"
         ],
-        "negative": []
+        "negative": [
+          "cut"
+        ]
       }
     },
     {
@@ -110,20 +114,18 @@
       "opm_year_ago": 6.67,
       "cfo_to_pat": 1.25,
       "debt_equity": 0.1,
-      "price": 554.7,
-      "pct_from_52w_high": 0.0,
+      "price": 526.35,
+      "pct_from_52w_high": 5.11,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Honasa Consumer Ltd. Share Price Today Hits 52-Week High - Univest",
-          "Honasa Consumer Ltd Upgraded to Buy on Strong Financials and Bullish Technicals - MarketsMojo",
+          "Honasa Consumer Ltd. Share Price Today Near 52-Week High - Univest",
+          "Honasa Consumer Ltd is Rated Hold by MarketsMOJO - MarketsMojo",
           "TRUSTMF Large & Mid Cap Reg Gr NAV, Mutual Fund Returns & Scheme History - HDFC Sky"
         ],
-        "positive": [
-          "upgrade"
-        ],
+        "positive": [],
         "negative": []
       }
     },
@@ -141,16 +143,16 @@
       "opm_year_ago": 7.32,
       "cfo_to_pat": 1.84,
       "debt_equity": 0.09,
-      "price": 1344.4,
-      "pct_from_52w_high": 3.29,
+      "price": 1350.3,
+      "pct_from_52w_high": 2.87,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Shyam Metalics And Energy Share Price: price action today - Univest",
+          "Shyam Metalics Share Price Today: Price Rise and Valuation - Univest",
           "Shyam Metalics And Energy Share Price: price action update - Univest",
-          "57 Best Metal Stocks To Buy In India November 2026 - Samco"
+          "Shyam Metalics And Energy Ltd. (SHYAMMETL) Share Price Near 52-Week High After 3.29% Rise - Univest"
         ],
         "positive": [],
         "negative": []
@@ -170,16 +172,16 @@
       "opm_year_ago": 23.64,
       "cfo_to_pat": 1.21,
       "debt_equity": 0.29,
-      "price": 20040.0,
-      "pct_from_52w_high": 10.75,
+      "price": 20025.0,
+      "pct_from_52w_high": 10.82,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Solar Industries India Share Price Today After Rs 500 Gain - Univest",
-          "Solar Industries India Ltd. 52 Week High Streak Analysis - Univest",
-          "Solar Industries India Ltd Surges 3.35% to Day's High of Rs 20,141 — Outperforms Sector by 2.33 Percentage Points - MarketsMojo"
+          "Solar Industries India Ltd is Rated Buy - MarketsMojo",
+          "Top Gainers Today 08-Dec-2026: Small Caps Hit 20% Circuits - Multibagg AI",
+          "Camlin Fine Sciences Ltd. Share Price Rises 8.98% Today - Univest"
         ],
         "positive": [],
         "negative": []
@@ -199,16 +201,16 @@
       "opm_year_ago": 19.67,
       "cfo_to_pat": 1.37,
       "debt_equity": 0.29,
-      "price": 5180.3,
+      "price": 5667.6,
       "pct_from_52w_high": 0.0,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Gujarat Fluorochem Yearly results, Financial Summary - The Economic Times",
-          "Gujarat Fluorochemicals Share Price Today Near Peak Zone - Univest",
-          "Gujarat Fluorochemicals Ltd is Rated Hold - MarketsMojo"
+          "Privi Speciality Chemicals Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "Gujarat Fluorochemicals Ltd Signals Upside After Bullish Chart Pattern - FlipItMoney",
+          "Top Losers Today 01-Dec-2026: Steel Strips Wheels Drops 11.49% - Multibagg AI"
         ],
         "positive": [],
         "negative": []
@@ -228,16 +230,16 @@
       "opm_year_ago": 11.24,
       "cfo_to_pat": 1.57,
       "debt_equity": 0.19,
-      "price": 5100.1,
+      "price": 5404.1,
       "pct_from_52w_high": 0.0,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
+          "Sansera Engineering Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
           "Sansera Engineering Share Price Rises 2% Today - Univest",
-          "Sansera Engineering Ltd Hits All-Time High of Rs 4,886 as Momentum Builds Across Timeframes - MarketsMojo",
-          "Sansera Engineering Ltd. Share Price Today Near Yearly High - Univest"
+          "Sansera Engineering Ltd Hits All-Time High of Rs 5,472 as Momentum Builds Across Timeframes - MarketsMojo"
         ],
         "positive": [],
         "negative": []
@@ -257,19 +259,19 @@
       "opm_year_ago": 7.86,
       "cfo_to_pat": 1.25,
       "debt_equity": 0.4,
-      "price": 1409.0,
-      "pct_from_52w_high": 1.47,
+      "price": 1436.0,
+      "pct_from_52w_high": 0.0,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Uno Minda Share Price Falls 3.59%, Target Rs 1388.60 - Univest",
-          "3,201 Call Contracts Traded on Uno Minda Ltd as Stock Hits New 52-Week High - MarketsMojo",
-          "Uno Minda Shows Bullish Breakout on Daily Chart - FlipItMoney"
+          "Four Stocks To Buy Today, December 4: Uno Minda, Narayana Hrudayalaya, Aurobindo Pharma And Apollo Hospitals - NDTV Profit",
+          "MarketsMOJO Upgrades Uno Minda Ltd to Buy on Strong Technicals and Financials - MarketsMojo",
+          "HEROMOTORS Share Price Today - Hero Motors Ltd. Stock Price Live NSE/BSE - Univest"
         ],
         "positive": [
-          "contract"
+          "upgrade"
         ],
         "negative": []
       }
@@ -288,16 +290,16 @@
       "opm_year_ago": 20.01,
       "cfo_to_pat": 0.83,
       "debt_equity": 0.24,
-      "price": 1980.2,
-      "pct_from_52w_high": 0.0,
+      "price": 1979.8,
+      "pct_from_52w_high": 0.37,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Rubicon Research Ltd Hits All-Time High of Rs 1,965 as Momentum Builds Across Timeframes - MarketsMojo",
-          "Broad-Based Technical Strength Lifts Rubicon Research Ltd to 52-Week High of Rs 1935 - MarketsMojo",
-          "Encube Ethicals Ltd IPO Review: Price Band, Dates, Lot Size, Financials and Risks - Alice Blue"
+          "Rubicon Research Ltd receives EIR for PAI of manufacturing facility at Pithampur | EquityBulls - Howl.Link",
+          "GRAMEVA LTD Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "Rubicon Research gets VAI status from USFDA for Satara manufacturing facility - CNBC TV18"
         ],
         "positive": [],
         "negative": []
@@ -317,20 +319,21 @@
       "opm_year_ago": 26.69,
       "cfo_to_pat": 2.25,
       "debt_equity": 0.03,
-      "price": 3359.8,
-      "pct_from_52w_high": 13.23,
+      "price": 3409.0,
+      "pct_from_52w_high": 11.96,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
           "Siemens Energy India shares surge 6%; strong Q4 earnings, robust order outlook drive bullish brokerage... - Moneycontrol.com",
-          "Siemens Energy India shares surge 10% after strong Q4 operating performance; Check upside potential - CNBC TV18",
-          "Siemens Energy jumps 9% as Sept qtr PAT rises 81%; ₹12 dividend declared - Business Standard"
+          "Siemens Energy shares jump 8%, extend gains for third day; JPMorgan upgrades after results - CNBC TV18",
+          "Siemens Energy India commits Rs 3,000 crore for capacity - Multibagg AI"
         ],
         "positive": [
-          "dividend",
-          "order"
+          "capacity",
+          "order",
+          "upgrade"
         ],
         "negative": []
       }
@@ -349,18 +352,20 @@
       "opm_year_ago": 16.49,
       "cfo_to_pat": 1.29,
       "debt_equity": 0.3,
-      "price": 1464.1,
-      "pct_from_52w_high": 4.21,
+      "price": 1481.6,
+      "pct_from_52w_high": 3.07,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Dunearn Investments sells 2.37% stake in Global Health Ltd - scanx.trade",
-          "Paras Healthcare IPO: Price, Apply or Avoid - INDmoney",
-          "Stock Picks Today: NSE, PhysicsWallah, Thermax, Adani Ports, And More On Brokerages' Radar - NDTV Profit"
+          "Global Health to host analyst meet in Lucknow on Dec 17 - scanx.trade",
+          "Medanta's Long-Term Growth Outlook Keeps Nuvama Bullish At Initiation; Brokerage sees Over 16% Upside - NDTV Profit",
+          "Dr Ziauddin Hospitals Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs"
         ],
-        "positive": [],
+        "positive": [
+          "capacity"
+        ],
         "negative": []
       }
     },
@@ -378,16 +383,15 @@
       "opm_year_ago": 54.38,
       "cfo_to_pat": 1.01,
       "debt_equity": 0.1,
-      "price": 500.15,
-      "pct_from_52w_high": 0.0,
+      "price": 474.6,
+      "pct_from_52w_high": 5.11,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "International Gemological Institute Ltd Achieves 25% Public Float - Multibagg AI",
-          "International Gemological Institute shares worth ₹281 crore change hands in pre-open block window - CNBC TV18",
-          "Why is International Gemological Institute stock climbing today? - Investing.com"
+          "International Gemological Institute Limited – Share Price, Fundamentals & Ratios - Multibagg AI",
+          "Upper & Lower Circuit Stocks Today, November 30, 2026 at 12:00 PM - HDFC Sky"
         ],
         "positive": [],
         "negative": []
@@ -407,18 +411,20 @@
       "opm_year_ago": 4.66,
       "cfo_to_pat": 2.42,
       "debt_equity": 0.47,
-      "price": 163.32,
-      "pct_from_52w_high": 5.56,
+      "price": 169.25,
+      "pct_from_52w_high": 2.13,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Samvardhana Motherson International Ltd. Key Financial Ratios – Valuation, Profitability & More - Value Research",
-          "Samvardhana Motherson Share Price News and Fundamental View - Univest",
-          "Samvardhana Motherson shifts RTA office address effective Dec 1, 2026 - scanx.trade"
+          "Samvardhana Motherson shifts RTA office address effective Dec 1, 2026 - scanx.trade",
+          "MOTHERSON Share Price and sector view after yearly high - Univest",
+          "Motherson completes 64.76% Autocruis acquisition in China - Multibagg AI"
         ],
-        "positive": [],
+        "positive": [
+          "acquisition"
+        ],
         "negative": []
       }
     },
@@ -436,16 +442,16 @@
       "opm_year_ago": 14.74,
       "cfo_to_pat": 1.37,
       "debt_equity": 0.31,
-      "price": 2210.6,
-      "pct_from_52w_high": 6.4,
+      "price": 2173.6,
+      "pct_from_52w_high": 7.96,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Emcure Pharmaceuticals Shares Fall After Rs 1,280 Crore Block Deal - Equitypandit",
           "News by CNBC TV18 on TradingView, 2026-12-02 — cnbctv:0742f8a68094b:0 - TradingView",
-          "Emcure Pharma shares fall 5% after equity worth ₹1,280 crore changes hands in block deals - CNBC TV18"
+          "Emcure Pharma promoters to offload 2.87% stake to meet SEBI's MPS norms – what shareholders need to... - Moneycontrol.com",
+          "Windlas Biotech IPO Date, Price Band, Issue Size - IPO Watch"
         ],
         "positive": [
           "deal"
@@ -453,6 +459,35 @@
         "negative": [
           "sebi"
         ]
+      }
+    },
+    {
+      "symbol": "EXIDEIND",
+      "name": "Exide Industries Ltd.",
+      "sector": "Consumer Cyclical",
+      "status": "pass",
+      "fails": [],
+      "unverified": [],
+      "score": 63.4,
+      "sales_yoy": 21.25,
+      "pat_yoy": 66.41,
+      "opm_now": 7.79,
+      "opm_year_ago": 5.48,
+      "cfo_to_pat": 2.07,
+      "debt_equity": 0.11,
+      "price": 388.35,
+      "pct_from_52w_high": 20.85,
+      "above_200dma": true,
+      "holdings": "CHECK (promoter / pledge / FII-DII)",
+      "check_note": "",
+      "news": {
+        "headlines": [
+          "Belrise Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "Exide Industries Ltd Technical Momentum Shifts Amid Mixed Indicator Signals - MarketsMojo",
+          "HBL Engineering Ltd. Share Price Rise Streak, valuation view - Univest"
+        ],
+        "positive": [],
+        "negative": []
       }
     },
     {
@@ -469,19 +504,21 @@
       "opm_year_ago": 5.01,
       "cfo_to_pat": 1.45,
       "debt_equity": 0.97,
-      "price": 677.5,
-      "pct_from_52w_high": 4.7,
+      "price": 689.4,
+      "pct_from_52w_high": 3.03,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Kalyan Jewellers stock jumps over 3%; HSBC bullish on demand, growth potential of affordable gold brand - Moneycontrol.com",
-          "Kalyan Jewellers India (KALYANKJIL) Share Price rises 4.45% as stock trades at Rs 689.45 - Univest",
-          "Kalyan Jewellers India Ltd – Share Price, Fundamentals & Ratios - Multibagg AI"
+          "Kalyan Jewellers India Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
+          "Kalyan Jewellers shares plunge 5%, Titan falls 1% as gold prices extend losses amid US Fed rate hike fears - Moneycontrol.com",
+          "Kalyan Jewellers India Ltd. (KALYANKJIL) Share Price Rises 2.16% Today; Market Cap at Rs 69,920.67 Cr - Univest"
         ],
         "positive": [],
-        "negative": []
+        "negative": [
+          "loss"
+        ]
       }
     },
     {
@@ -498,18 +535,20 @@
       "opm_year_ago": 58.62,
       "cfo_to_pat": null,
       "debt_equity": null,
-      "price": 241.09,
-      "pct_from_52w_high": 0.0,
+      "price": 236.11,
+      "pct_from_52w_high": 2.07,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Billionbrains Garage Ventures Ltd Sees Technical Momentum Shift Amid Strong Returns - MarketsMojo",
-          "Stocks To Buy: Equirus sees up to 23% upside for these two capital market stocks - CNBC TV18",
-          "Top Traded by Volume Today 01-Dec-2026: Vodafone Idea Ltd Leads - Multibagg AI"
+          "Billionbrains Garage Ventures Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
+          "Groww Share Price - Upstox",
+          "Groww Takes Zerodha's F&O Crown, Becomes India's Biggest Broker By Active Traders - NDTV Profit"
         ],
-        "positive": [],
+        "positive": [
+          "deal"
+        ],
         "negative": []
       }
     },
@@ -527,25 +566,19 @@
       "opm_year_ago": 60.63,
       "cfo_to_pat": null,
       "debt_equity": null,
-      "price": 4121.4,
-      "pct_from_52w_high": 6.16,
+      "price": 4085.0,
+      "pct_from_52w_high": 6.98,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
+          "BSE Share Price Today - BSE Stock Analysis - Equitypandit",
           "BSE Share Price Today - BSE on NSE/BSE - scanx.trade",
-          "NSE, BSE stock ratings: HSBC initiates coverage; sees strong growth prospects for BSE, limited upside for NSE - TradingView",
-          "BSE shares gain 3%, hit 4-month high on HDFC Securities' upgrade to 'Buy' - Business Standard"
+          "BSE (NSEI:BSE) Stock Forecast & Analyst Predictions - Simply Wall St"
         ],
-        "positive": [
-          "approval",
-          "contract",
-          "upgrade"
-        ],
-        "negative": [
-          "sebi"
-        ]
+        "positive": [],
+        "negative": []
       }
     },
     {
@@ -564,50 +597,21 @@
       "opm_year_ago": null,
       "cfo_to_pat": null,
       "debt_equity": null,
-      "price": 1060.5,
-      "pct_from_52w_high": 8.48,
+      "price": 1096.0,
+      "pct_from_52w_high": 5.42,
       "above_200dma": true,
       "holdings": "CHECK (promoter / pledge / FII-DII)",
       "check_note": "",
       "news": {
         "headlines": [
-          "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "Bajaj Finance Share Price rises 2.74% on valuation view - Univest",
-          "Top Gainers & Losers Today, December 4, 2026 at 3:30 PM IST - HDFC Sky"
+          "Bajaj Finance Ltd – Share Price, Fundamentals & Ratios - Multibagg AI",
+          "Bajaj Finance Ltd. Share Price Rise Streak and Valuation - Univest",
+          "Bajaj Nivesh Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
         ],
         "positive": [],
-        "negative": []
-      }
-    },
-    {
-      "symbol": "BAJAJHLDNG",
-      "name": "Bajaj Holdings & Investment Ltd.",
-      "sector": "Financial Services",
-      "status": "pass",
-      "fails": [],
-      "unverified": [
-        "margin"
-      ],
-      "score": 27.5,
-      "sales_yoy": 20.89,
-      "pat_yoy": 27.86,
-      "opm_now": null,
-      "opm_year_ago": null,
-      "cfo_to_pat": null,
-      "debt_equity": null,
-      "price": 12015.0,
-      "pct_from_52w_high": 5.01,
-      "above_200dma": true,
-      "holdings": "CHECK (promoter / pledge / FII-DII)",
-      "check_note": "",
-      "news": {
-        "headlines": [
-          "Bajaj Holdings & Investment (BAJAJHLDNG) Share Price Near 52-Week High as Stock Trades at Rs 12,753 - Univest",
-          "Bajaj Holdings & Investment Ltd Rallies 3.1% and Holds Above All Key Moving Averages - MarketsMojo",
-          "Top Gainers Today 30-Nov-2026: Indo Borax & Chemicals Gains 20% - Multibagg AI"
-        ],
-        "positive": [],
-        "negative": []
+        "negative": [
+          "fraud"
+        ]
       }
     }
   ]
