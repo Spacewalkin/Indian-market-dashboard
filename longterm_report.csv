@@ -1,10 +1,10 @@
 Symbol,Sector,Score/100,Verdict,Price,From 52W high %,P/E,PEG,Qtr rev YoY %,Qtr profit YoY %,ROE %,Red flags,Data coverage %
-KPIL,Industrials,83,STRONG CANDIDATE - accumulate in tranches,1306.9,-10,19,0.6,13,35,15,,100
-BEL,Industrials,80,GOOD - buy small / add on dips,420.2,-10,48,1.8,65,59,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,100
-KALYANKJIL,Consumer Cyclical,79,GOOD - buy small / add on dips,680.5,-4,44,0.9,31,64,27,,100
-HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,527.8,-5,62,0.7,36,86,21,,94
-COFORGE,Technology,76,GOOD - buy small / add on dips,2246.6,-1,44,1.4,54,42,13,,100
-MINDACORP,Consumer Cyclical,75,GOOD - buy small / add on dips,712.1,-5,30,3.7,43,68,20,,94
-TITAN,Consumer Cyclical,70,GOOD - buy small / add on dips,4746.3,-8,60,3.7,10,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
-MANAPPURAM,Financial Services,67,DIP WITH INTACT FUNDAMENTALS - small tranche,262.5,-29,13,0.1,43,223,13,,93
-SWIGGY,Consumer Cyclical,59,AVOID - thesis check needed,215.6,-48,n/a,n/a,53,n/a,-27,Operating cash flow negative; Low data coverage (51%) - verify manually,51
+KPIL,Industrials,83,STRONG CANDIDATE - accumulate in tranches,1300.0,-11,19,0.6,13,35,15,,100
+BEL,Industrials,80,GOOD - buy small / add on dips,421.0,-10,48,1.8,65,59,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,100
+KALYANKJIL,Consumer Cyclical,79,GOOD - buy small / add on dips,689.4,-3,45,1.0,31,64,27,,100
+HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,526.0,-5,62,0.7,36,86,21,,94
+COFORGE,Technology,76,GOOD - buy small / add on dips,2269.0,-0,44,1.4,54,42,13,,100
+MINDACORP,Consumer Cyclical,75,GOOD - buy small / add on dips,723.0,-4,31,3.8,43,68,20,,94
+TITAN,Consumer Cyclical,67,WATCH - wait for better price or data,4811.8,-7,61,3.8,10,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
+MANAPPURAM,Financial Services,67,DIP WITH INTACT FUNDAMENTALS - small tranche,265.2,-29,13,0.1,43,223,13,,93
+SWIGGY,Consumer Cyclical,59,AVOID - thesis check needed,217.2,-48,n/a,n/a,53,n/a,-27,Operating cash flow negative; Low data coverage (51%) - verify manually,51
