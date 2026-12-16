@@ -1,10 +1,10 @@
 Symbol,Sector,Score/100,Verdict,Price,From 52W high %,P/E,PEG,Qtr rev YoY %,Qtr profit YoY %,ROE %,Red flags,Data coverage %
-BEL,Industrials,80,GOOD - buy small / add on dips,426.9,-9,49,1.8,65,59,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,100
-KALYANKJIL,Consumer Cyclical,79,GOOD - buy small / add on dips,706.5,-1,46,1.0,31,64,27,,100
-KPIL,Industrials,78,GOOD - buy small / add on dips,1284.8,-12,19,0.6,13,35,15,,100
-HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,525.0,-5,62,0.7,36,86,21,,94
-COFORGE,Technology,76,GOOD - buy small / add on dips,2286.5,0,45,1.5,54,42,13,,100
-MINDACORP,Consumer Cyclical,74,GOOD - buy small / add on dips,797.5,0,34,4.2,43,68,20,,94
-TITAN,Consumer Cyclical,67,WATCH - wait for better price or data,4784.5,-7,60,3.8,10,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
-MANAPPURAM,Financial Services,63,DIP WITH INTACT FUNDAMENTALS - small tranche,255.2,-31,12,0.1,43,223,13,,93
-SWIGGY,Consumer Cyclical,59,AVOID - thesis check needed,216.0,-48,n/a,n/a,53,n/a,-27,Operating cash flow negative; Low data coverage (51%) - verify manually,51
+KPIL,Industrials,81,STRONG CANDIDATE - accumulate in tranches,1301.5,-11,19,0.6,13,35,15,,100
+BEL,Industrials,80,GOOD - buy small / add on dips,426.6,-9,49,1.8,65,59,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,100
+KALYANKJIL,Consumer Cyclical,79,GOOD - buy small / add on dips,700.0,-2,45,1.0,31,64,27,,100
+HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,540.2,-3,63,0.7,36,86,21,,94
+COFORGE,Technology,76,GOOD - buy small / add on dips,2240.3,-2,44,1.4,54,42,13,,100
+MINDACORP,Consumer Cyclical,74,GOOD - buy small / add on dips,809.0,-0,35,4.2,43,68,20,,94
+TITAN,Consumer Cyclical,70,GOOD - buy small / add on dips,4752.8,-8,60,3.7,10,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
+MANAPPURAM,Financial Services,63,WATCH - wait for better price or data,253.6,-32,12,0.1,43,223,13,"In a downtrend (below 200-DMA, 6m < -20%)",93
+SWIGGY,Consumer Cyclical,59,AVOID - thesis check needed,215.0,-48,n/a,n/a,53,n/a,-27,Operating cash flow negative; Low data coverage (51%) - verify manually,51
