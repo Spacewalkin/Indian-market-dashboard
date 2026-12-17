@@ -133,7 +133,6 @@ main{padding-bottom:84px}
 </style>
 </head>
 <body>
-  <p style="text-align:center"><a href="fundamentals.html" style="color:#4fd1a5">Fundamental analysis and stock search</a></p>
 <div class="shell">
   <aside class="side">
     <div class="brand"><b>📈 India Market</b><small>Track · Analyse · Grow</small></div>
@@ -1158,6 +1157,56 @@ function holdGroups(rows, card) {
   if (!rows.some(x => stratOf(x.h) !== "")) return rows.map(card).join("");
   return SGROUPS.map(([k, name]) => { const g = rows.filter(x => stratOf(x.h) === k); return g.length ? `<h3 style="margin:14px 0 6px">${name} (${g.length})</h3>` + g.map(card).join("") : ""; }).join("");
 }
+// ---- Risk alerts: only what could harm an open holding. Built in the browser from data already loaded. ----
+const RISK_RE = /\b(auditor|resigns?|resignation|pledge[ds]?|stake sale|block deal|offer for sale|ofs|downgrades?|downgraded|raids?|sebi|fraud|probe|penalty|default|show.cause|insolvency|recall|import alert|warning letter|cancell?ed|cancellation|terminat\w+|tax demand|gst demand)\b/i;
+function holdingRisks(h) {
+  const out = [], add = (lv, t, l) => out.push({lv, t, l}), s = D.stocks[h.sym];
+  if (!s) { add(1, "Not in today's price data, so price and trend are not checked."); }
+  else {
+    let stop = h.stop, exited = null;
+    if (h.sys) { loadHist(); const L = ladderOf(h); if (!L.err) { stop = Math.max(stop || 0, L.stop); exited = L.exited; } }
+    const p = s.p, e = s.e || [1, 1, 1];
+    if (exited) add(2, "Traded down to the ladder stop on " + fd(exited.d) + ". Check your broker and exit if still held.");
+    else if (stop && p <= stop) add(2, "Price ₹" + fv(p) + " is at or below your stop ₹" + fv(Math.round(stop * 20) / 20) + ".");
+    else if (stop && (p / stop - 1) * 100 <= 3) add(1, "Only " + ((p / stop - 1) * 100).toFixed(1) + "% above your stop ₹" + fv(Math.round(stop * 20) / 20) + ".");
+    else if (!stop) add(1, "No stop-loss saved.");
+    if (s.d <= -3) add(s.d <= -5 ? 2 : 1, "Down " + Math.abs(s.d).toFixed(1) + "% in the latest session.");
+    if (!e[0] && !e[1]) add(1, "Below both its 20 and 50 EMA.");
+    else if (!e[1]) add(1, "Below its 50 EMA.");
+    const peers = Object.values(D.stocks).filter(x => x.sec === s.sec && x.e);
+    if (s.sec && peers.length >= 8) { const b = peers.filter(x => x.e[1]).length / peers.length * 100; if (b < 30) add(1, "Weak sector: only " + Math.round(b) + "% of " + s.sec + " stocks are above their 50 EMA."); }
+  }
+  const ev = D.events || {};
+  (ev.results || []).filter(x => x.s === h.sym).forEach(x => { const n = daysTo(x.d); if (n >= 0 && n <= 10) add(n <= 2 ? 2 : 1, "Results " + inDays(n) + ". A gap can jump past your stop."); });
+  (ev.actions || []).filter(x => x.s === h.sym).forEach(x => { const n = daysTo(x.d); if (n >= 0 && n <= 5) add(1, x.what + " (" + inDays(n) + "). The price may adjust, so recheck your stop."); });
+  const r = resOf(h.sym); if (resFresh(r) && r.sig === "Bad") add(1, "Latest results (" + r.q + ") look weak.");
+  const c = coOf(h.sym) || {}, seen = {};
+  const news = [].concat(c.news || [], (D.news || {})[h.sym] || [], (ev.catalysts || []).filter(x => x.s === h.sym), ((cnOf(h.sym) || {}).developments || []));
+  const found = news.filter(x => {
+    if (!x.t || seen[x.t] || !x.d || -daysTo(x.d) > 14) return false;
+    seen[x.t] = 1;
+    const k = readHeadline(x.t);
+    return k.cat !== "Market roundup" && (RISK_RE.test(x.t) || k.tone < 0 || x.tone === "neg" || x.tone === -1);
+  }).sort((a, b) => (RISK_RE.test(b.t) - RISK_RE.test(a.t)) || String(b.d).localeCompare(a.d));
+  const topic = {}, uniq = found.filter(x => { const m = RISK_RE.exec(x.t); if (!m) return true; const k = m[0].toLowerCase(); if (topic[k]) return false; return topic[k] = true; });
+  uniq.slice(0, 3).forEach(x => add(1, "News, " + fd(String(x.d).slice(0, 10)) + ": " + x.t, x.l));
+  return out.sort((a, b) => b.lv - a.lv);
+}
+function riskBox(open) {
+  if (!open.length) return "";
+  const rows = open.map(h => ({h, a: holdingRisks(h)})), bad = rows.filter(x => x.a.length).sort((x, y) => y.a[0].lv - x.a[0].lv || y.a.length - x.a.length);
+  const clear = rows.filter(x => !x.a.length).map(x => x.h.sym), high = bad.filter(x => x.a[0].lv === 2).length;
+  const noNews = CO === null ? [] : open.filter(h => !((coOf(h.sym) || {}).news || []).length).map(h => h.sym);
+  const col = high || gateOn() ? "var(--dn)" : bad.length ? "var(--am)" : "var(--up)";
+  const head = high ? high + " holding" + (high > 1 ? "s need" : " needs") + " attention now" : bad.length ? bad.length + " holding" + (bad.length > 1 ? "s" : "") + " to check" : "No risk found by these checks";
+  const mkt = gateOn() ? "Market data is not verified right now. Check live prices in your broker." : decision() === "NO TRADE" ? "Market reading is NO TRADE, so weak stocks can fall faster." : "";
+  return `<h2>Risk alerts</h2><div class="card" style="border-left:4px solid ${col}"><b style="color:${col}">${head}</b>
+  ${mkt ? `<div class="sub" style="margin-top:4px">${esc(mkt)}</div>` : ""}
+  ${bad.map(({h, a}) => `<div style="border-top:1px solid var(--line);margin-top:8px;padding-top:8px"><b>${stk(h.sym, h.sym)}</b> <span class="tag ${a[0].lv === 2 ? "r" : "a"}">${a[0].lv === 2 ? "Act" : "Watch"}</span><ul class="ul">${a.map(x => "<li>" + (x.l ? link(x.t, x.l) : esc(x.t)) + "</li>").join("")}</ul></div>`).join("")}
+  ${clear.length ? `<div class="mu" style="margin-top:8px">Nothing flagged: ${esc(clear.join(", "))}</div>` : ""}
+  ${CO === null ? '<div class="mu" style="margin-top:6px">Company news is still loading.</div>' : noNews.length ? `<div class="mu" style="margin-top:6px">No company headlines collected for: ${esc(noNews.join(", "))}</div>` : ""}
+  <div class="mu" style="margin-top:6px">${esc(stamp())}. Headlines from the last 14 days are picked by keywords, so open each one before acting. News can be missed.</div></div>`;
+}
 function renderPort() {
   $("asof").textContent = stamp();
   const a = pload(), open = a.filter(x => !x.sold), sold = a.filter(x => x.sold);
@@ -1193,6 +1242,7 @@ function renderPort() {
   const sc = x => { const pn = x.qty * (x.sold.px - x.avg); return `<div class="nc ${pn >= 0 ? "pos" : "neg"}">${stratOf(x) ? '<span class="mu">' + stratOf(x) .replace("sys", "System").replace("gh", "GitHub") + " · </span>" : ""}<b>${esc(x.sym)}</b> sold ${x.qty} at ₹${fv(x.sold.px)} on ${esc(x.sold.d)} (bought at ₹${fv(x.avg)}) <b class="${pn >= 0 ? "up" : "dn"}">${pn >= 0 ? "+" : "-"}₹${fv(Math.abs(Math.round(pn)))}</b> <button onclick="pfixsold(${x.id})">Edit</button> <button onclick="pdel(${x.id})">x</button></div>`; };
   $("app").innerHTML = `${nav()}<h2 style="margin-top:20px">My portfolio</h2>
   <div class="note" style="margin-top:0">Your holdings are saved only in this browser on this device and are not uploaded. Use Export to keep a backup. Each review is rule-based, from price, trend (20/50/200 EMA), your own stop and target, and the latest quarterly results. It is not a forecast or a certainty, so the final call is yours.${gateOn() ? " Data is not verified right now, so treat every signal as reference only." : ""}</div>
+  ${riskBox(open)}
   <h2>Summary</h2>${sum}
   ${stratBlock(open, sold)}
   ${secBlock}
@@ -1274,7 +1324,7 @@ function rsHTML() {
 // ---- Company brief: company_brief.json (auto: profile + tagged headlines) + company_notes.json (curated: exports, imports, deals) ----
 let CO = null, CN = null, NSE = null, feedCat = "imp", feedTone = 0;
 function loadCO() {
-  const v = "?v=" + Math.floor(Date.now() / 60000), re = () => { const el = document.activeElement; if ((view === "stock" || view === "lt" || view === "feed") && !(el && ["INPUT", "TEXTAREA", "SELECT"].includes(el.tagName)) && !document.querySelector("details[open]")) render(); };
+  const v = "?v=" + Math.floor(Date.now() / 60000), re = () => { const el = document.activeElement; if ((view === "stock" || view === "lt" || view === "feed" || view === "port") && !(el && ["INPUT", "TEXTAREA", "SELECT"].includes(el.tagName)) && !document.querySelector("details[open]")) render(); };
   Promise.all([getJ("company.json" + v), getJ("company_brief.json" + v)]).then(([a, b]) => {
     const A = a && a.stocks ? a : {stocks: {}}, B = b && b.stocks ? b : {stocks: {}};
     CO = {updated: A.updated || B.updated || "", stocks: Object.assign({}, A.stocks, B.stocks)}; re();
