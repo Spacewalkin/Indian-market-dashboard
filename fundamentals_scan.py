@@ -33,20 +33,38 @@ def num(x):
     except (TypeError, ValueError):
         return None
 
+ALIASES = {"Total Revenue": ["Total Revenue", "Operating Revenue", "Revenue"],
+           "Net Income": ["Net Income", "Net Income Common Stockholders"]}
+
+def find(df, name):
+    """The row label in df for name, ignoring spaces and capitals."""
+    if df is None or df.empty:
+        return None
+    have = {str(i).replace(" ", "").lower(): i for i in df.index}
+    for n in ALIASES.get(name, [name]):
+        label = have.get(n.replace(" ", "").lower())
+        if label is not None and df.loc[label].notna().any():
+            return label
+    return None
+
 def row(df, name):
     """Statement row, oldest to newest, keeping gaps as None."""
-    if df is None or df.empty or name not in df.index:
+    name = find(df, name)
+    if name is None:
         return []
     return [num(v) for v in df.loc[name].sort_index()]
 
 def cagr(v):
+    while v and v[0] is None:  # Yahoo often leaves the oldest year empty
+        v = v[1:]
     if len(v) < 3 or v[0] is None or v[-1] is None or v[0] <= 0 or v[-1] <= 0:
         return None
     return ((v[-1] / v[0]) ** (1 / (len(v) - 1)) - 1) * 100
 
 def yoy(df, name):
     """Latest quarter against the same quarter a year earlier, matched by date."""
-    if df is None or df.empty or name not in df.index:
+    name = find(df, name)
+    if name is None:
         return None
     s = df.loc[name].dropna().sort_index()
     if s.empty:
@@ -96,6 +114,8 @@ def analyse(sym, name, industry, seg):
         raise ValueError("no price data")
     financial = industry == "Financial Services"
     rev, pat = row(inc, "Total Revenue"), row(inc, "Net Income")
+    if not rev and inc is not None and not inc.empty:
+        print("No revenue row for", sym, "- labels:", [str(i) for i in inc.index if "Rev" in str(i)])
     cfo, eq = row(cf, "Operating Cash Flow"), row(bal, "Stockholders Equity")
     debt = row(bal, "Total Debt")
     pairs = [(c, p) for c, p in zip(cfo[-3:], pat[-3:]) if c is not None and p is not None]
@@ -119,7 +139,7 @@ def analyse(sym, name, industry, seg):
         if pairs and profit > 0 and m["cash_conversion"] < 0.5: flags.append("Weak cash flow vs profit")
     if m["q_profit"] is not None and m["q_profit"] < -20: flags.append("Quarterly profit down over 20%")
     if total is None or cover < 70: verdict = "Not enough data"
-    elif total >= 70 and not flags: verdict = "Shortlist"
+    elif total >= 70 and not flags and m["rev_cagr"] is not None and m["pat_cagr"] is not None: verdict = "Shortlist"
     elif total >= 55: verdict = "Watchlist"
     else: verdict = "Weak"
     years = [str(d.year) for d in sorted(inc.columns)] if not inc.empty else []

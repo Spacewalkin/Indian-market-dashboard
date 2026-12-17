@@ -1471,6 +1471,7 @@ function ltDecision(k, q, dist, s) {
   return {label, cls, grp, nws, pos, neg};
 }
 function ltView(sym) {
+  if (FA && FA.map[sym]) return faView(sym);
   const st = D.stocks[sym]; if (!st) return "";
   const f = LT && LT.stocks ? LT.stocks[sym] : null, e = st.e || [0, 0, 0], held = pload().some(x => x.sym === sym && !x.sold);
   const r = f && LT ? ltScore(sym, f, sectorPE()) : null, rs = RS && RS.stocks ? RS.stocks.find(x => x.symbol === sym) : null;
@@ -1507,7 +1508,68 @@ function ltView(sym) {
     <ul class="ul" style="margin:0">${why.map(x => "<li>" + esc(x) + "</li>").join("")}</ul>${num.length ? '<h3 style="margin:10px 0 4px;font-size:13px">Numbers</h3><ul class="ul" style="margin:0">' + num.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : ""}
     ${flags.length ? "<div style='margin-top:6px'>" + flags.map(x => '<span class="tag r">' + esc(x) + "</span>").join("") + "</div>" : ""}    <div class="mu" style="margin-top:8px">A lean to help you decide, not an instruction. Buy in 2 or 3 parts, check promoter holding and the latest conference call, and write your exit before you buy.</div></div>`;
 }
+// ---- Fundamentals scan (fundamentals.json): long-term list and stock view ----
+let FA = null;
+function loadFA() {
+  getJ("fundamentals.json?v=" + Math.floor(Date.now() / 60000)).then(r => {
+    const map = {}; ((r && r.stocks) || []).forEach(x => map[x.sym] = x);
+    FA = {map, updated: (r && r.updated) || ""};
+    const el = document.activeElement;
+    if ((view === "lt" || view === "stock") && !(el && ["INPUT", "TEXTAREA", "SELECT"].includes(el.tagName)) && !document.querySelector("details[open]")) render();
+  });
+}
+const noGrowth = x => x.metrics.rev_cagr == null || x.metrics.pat_cagr == null;
+function faDecision(x) {
+  const s = D.stocks[x.sym], dist = s && s.h ? (s.p / s.h - 1) * 100 : x.from_high, nws = recentNews(x.sym, 45);
+  const fix = (label, cls, grp) => ({label, cls, grp, nws, dist});
+  if (x.verdict === "Not enough data") return fix("Not enough data to judge", "a", "skip");
+  if (x.verdict === "Weak") return fix("Skip: the numbers are weak", "r", "skip");
+  if (x.verdict === "Watchlist") return fix("Watchlist: not strong enough yet", "a", "wait");
+  if (noGrowth(x)) return fix("Passed other checks, but growth data is missing", "a", "wait");
+  return Object.assign(ltDecision(x.sym, Math.max(x.score, 75), dist, s), {dist});
+}
+const faPillars = x => ["Quality", "Health", "Growth", "Valuation"].map(k => `<span class="tag ${x.pillars[k] == null ? "" : x.pillars[k] >= 70 ? "g" : x.pillars[k] >= 45 ? "a" : "r"}">${k} ${x.pillars[k] == null ? "not checked" : x.pillars[k] + "/100"}</span>`).join("");
+function faIdeas() {
+  const held = new Set(pload().filter(x => !x.sold).map(x => x.sym));
+  const items = Object.values(FA.map).filter(x => ltF === "all" || x.seg + " cap" === ltF).map(x => ({x, dec: faDecision(x)}));
+  const cnt = g => items.filter(i => i.dec.grp === g).length;
+  const chip = (cur, v, set, t) => `<button class="${cur === v ? "on" : ""}" onclick="${set}='${v}';render()">${t}</button>`;
+  const cell = ({x, dec}) => { const s = D.stocks[x.sym], nw = dec.nws.slice(0, 2);
+    return `<div class="cand"><div style="display:flex;justify-content:space-between;gap:8px"><b>${s ? stk(x.sym, x.name) : esc(x.name)}</b><span class="tag ${dec.cls}">${x.score == null ? "No score" : "Score " + x.score + "/100"}</span></div>
+    <div style="margin:4px 0"><span class="tag ${dec.cls}" style="font-weight:700">${esc(dec.label)}</span> <span class="mu">${esc(x.industry)} · ${esc(x.seg)} cap</span>${held.has(x.sym) ? ' <span class="tag a">You hold it</span>' : ""}</div>
+    <div class="cs">₹${fv(s ? s.p : x.price)}${dec.dist != null ? " · " + Math.abs(dec.dist).toFixed(0) + "% below its 52-week high" : ""}</div>
+    <div>${faPillars(x)}</div>${x.flags.length ? "<div>" + x.flags.map(f => '<span class="tag r">' + esc(f) + "</span>").join("") + "</div>" : ""}
+    ${nw.map(n => `<div class="nc">${toneTag(n.tone)} ${link(n.t, n.l)}</div>`).join("")}</div>`; };
+  const sec = (g, title) => { const l = items.filter(i => i.dec.grp === g).sort((a, b) => (b.x.score || 0) - (a.x.score || 0)); return l.length ? `<h3 style="margin:18px 0 6px">${title} (${l.length}${l.length > 40 ? ", top 40 shown" : ""})</h3>${l.slice(0, 40).map(cell).join("")}` : ""; };
+  const shown = (ltD === "all" || ltD === "buy" ? sec("buy", "Start buying in parts") : "") + (ltD === "all" || ltD === "wait" ? sec("wait", "Wait for a better price or clarity") : "") + (ltD === "skip" ? sec("skip", "Skip for now") : "");
+  return `<div class="sub">${items.length} stocks · ${cnt("buy")} to start in parts · ${cnt("wait")} to wait on · ${cnt("skip")} to skip. Numbers scanned ${esc(FA.updated)}.</div>
+  <div class="chips" style="margin:8px 0">${chip(ltF, "all", "ltF", "All sizes")}${["Large", "Mid", "Small"].map(c => chip(ltF, c + " cap", "ltF", c + " cap")).join("")}</div>
+  <div class="chips">${chip(ltD, "all", "ltD", "Buy and wait")}${chip(ltD, "buy", "ltD", "Start buying")}${chip(ltD, "wait", "ltD", "Wait")}${chip(ltD, "skip", "ltD", "Skip")}</div>
+  ${shown || '<p class="sub">No stock matches this filter.</p>'}
+  <div class="note">Scores come from Yahoo Finance figures, which can be late, missing or wrong. Management, governance, pledging and concalls are not checked. Treat the list as a place to start research; the final call is yours.</div>`;
+}
+function faView(sym) {
+  const x = FA.map[sym], m = x.metrics, dec = faDecision(x), s = D.stocks[sym], fin = x.industry === "Financial Services";
+  const na = v => v == null ? "–" : fv(v), pc = v => v == null ? "–" : fv(v) + "%";
+  const head = t => `<h3 style="margin:14px 0 4px;font-size:13px">${t}</h3>`, tbl = rows => `<div style="overflow-x:auto"><table>${rows}</table></div>`;
+  const nums = [["Return on equity", pc(m.roe)], ["Profit margin", pc(m.margin)], ["Debt to equity", fin ? "not used for lenders" : na(m.debt_equity)], ["Operating cash flow ÷ profit", fin ? "not used for lenders" : na(m.cash_conversion)], ["Revenue growth a year", pc(m.rev_cagr)], ["Profit growth a year", pc(m.pat_cagr)], ["Latest quarter sales, year on year", pc(m.q_sales)], ["Latest quarter profit, year on year", pc(m.q_profit)], ["P/E", na(m.pe)], ["Price to book", na(m.pb)], ["EV/EBITDA", na(m.ev_ebitda)]];
+  const peers = Object.values(FA.map).filter(p => p.industry === x.industry && p.sym !== sym && p.score != null && p.cover >= 70).sort((a, b) => b.score - a.score).slice(0, 5);
+  const all = Object.values(FA.map).filter(p => p.industry === x.industry), med = k => { const a = all.map(p => p.metrics[k]).filter(v => v != null && (k !== "pe" || v > 0)).sort((a, b) => a - b); return a.length ? a[Math.floor(a.length / 2)] : null; };
+  const above = x.dma200 ? (s ? s.p : x.price) >= x.dma200 : null;
+  return `<h2>Long-term analysis</h2><div class="card">
+  <span class="tag ${dec.cls}" style="font-weight:700">${esc(dec.label)}</span> <span class="tag ${dec.cls}">${x.score == null ? "No score" : "Score " + x.score + "/100"}</span> <span class="tag">${x.cover}% of score inputs available</span>
+  <div>${faPillars(x)}</div>${x.flags.length ? head("Red flags") + x.flags.map(f => '<span class="tag r">' + esc(f) + "</span>").join("") : ""}
+  ${x.about ? head("Business") + `<div class="mu">${esc(x.about)}${x.about.length >= 600 ? "…" : ""}</div>` : ""}
+  ${head("Key numbers")}${tbl(nums.map(r => `<tr><td style="text-align:left">${r[0]}</td><td>${r[1]}</td></tr>`).join(""))}
+  ${x.years.length ? head("Yearly results, ₹ crore") + tbl(`<tr><th style="text-align:left">Year</th><th>Revenue</th><th>Profit</th></tr>` + x.years.map((y, i) => `<tr><td style="text-align:left">${esc(y)}</td><td>${na(x.revenue[i])}</td><td>${na(x.profit[i])}</td></tr>`).join("")) : ""}
+  ${peers.length ? head("Peers in " + esc(x.industry)) + tbl(`<tr><th style="text-align:left">Stock</th><th>Score</th><th>P/E</th><th>ROE</th></tr>` + peers.map(p => `<tr><td style="text-align:left">${D.stocks[p.sym] ? stk(p.sym, p.sym) : esc(p.sym)}</td><td>${p.score}</td><td>${na(p.metrics.pe)}</td><td>${pc(p.metrics.roe)}</td></tr>`).join("")) + `<div class="mu">Industry middle value: P/E ${na(med("pe"))}, ROE ${pc(med("roe"))}. NSE industry groups are broad, so peers may not be direct rivals.</div>` : ""}
+  ${head("Price")}<div>${dec.dist != null ? Math.abs(dec.dist).toFixed(0) + "% below the 52-week high" : ""}${above == null ? "" : above ? ", above its 200-day average" : ", below its 200-day average"}.</div>
+  ${head("Check yourself before buying")}<ul class="ul"><li>Promoter holding and pledging.</li><li>Management, auditor notes and related-party deals.</li><li>Latest concall, order book and any pending legal case.</li></ul>
+  <a href="https://www.screener.in/company/${encodeURIComponent(sym)}/" target="_blank" rel="noopener"><button>Open on Screener</button></a>
+  <div class="mu" style="margin-top:8px">Scanned ${esc(FA.updated)} from Yahoo Finance. A rule-based reading, not an instruction.</div></div>`;
+}
 function ltIdeas() {
+  if (FA && Object.keys(FA.map).length) return faIdeas();
   if (!LT && !RS) return '<p class="sub">Loading…</p>';
   const hasLT = LT && Object.keys(LT.stocks).length, hasRS = RS && RS.stocks && RS.stocks.length;
   if (!hasLT && !hasRS) return '<p class="sub">No long-term data yet. Run "Update long-term data" (and the research scan) once from the Actions tab of your GitHub repo, then reload.</p>';
@@ -1852,6 +1914,7 @@ Promise.all([loadData(true), loadStatus()]).then(([d]) => {
   loadPicks();
   loadRes();
   loadLT();
+  loadFA();
   loadCO();
   loadPreLocal();
   setInterval(loadPicks, 600000);
