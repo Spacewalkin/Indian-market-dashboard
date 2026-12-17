@@ -1,34 +1,22 @@
 name: Fundamentals scan
-
 on:
   schedule:
-    - cron: "30 4 * * 6"   # every Saturday 10:00 AM IST
-  workflow_dispatch:        # lets you run it manually from the Actions tab
-
+    - cron: "30 2 * * 6"   # Saturday 8:00 AM IST
+  workflow_dispatch:
 permissions:
   contents: write
-
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-
-      - name: Install packages
-        run: pip install yfinance pandas
-
-      - name: Run scan
-        run: python fundamentals_scan.py
-
-      - name: Save results
-        run: |
+          python-version: "3.12"
+      - run: pip install yfinance pandas requests
+      - run: python fundamentals_scan.py
+      - run: |
           git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add -A data
-          git commit -m "Fundamentals scan" || echo "No changes"
-          git push
+          git config user.email "github-actions@users.noreply.github.com"
+          git add fundamentals.json
+          git diff --cached --quiet || (git commit -m "Update fundamentals" && git pull --rebase && git push)
