@@ -1,10 +1,10 @@
 Symbol,Sector,Score/100,Verdict,Price,From 52W high %,P/E,PEG,Qtr rev YoY %,Qtr profit YoY %,ROE %,Red flags,Data coverage %
-BEL,Industrials,80,GOOD - buy small / add on dips,423.2,-10,48,1.8,65,59,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,100
-KALYANKJIL,Consumer Cyclical,79,GOOD - buy small / add on dips,702.9,-1,45,1.0,31,64,27,,100
-KPIL,Industrials,78,GOOD - buy small / add on dips,1277.9,-12,18,0.6,13,35,15,,100
-HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,527.9,-5,62,0.7,36,86,21,,94
+KPIL,Industrials,81,STRONG CANDIDATE - accumulate in tranches,1314.1,-10,19,0.6,13,35,15,,100
+BEL,Industrials,80,GOOD - buy small / add on dips,423.0,-10,48,1.8,65,59,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,100
+KALYANKJIL,Consumer Cyclical,79,GOOD - buy small / add on dips,707.0,-1,46,1.0,31,64,27,,100
+HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,558.9,1,66,0.8,36,86,21,,94
 COFORGE,Technology,76,GOOD - buy small / add on dips,2258.0,-1,44,1.4,54,42,13,,100
-MINDACORP,Consumer Cyclical,74,GOOD - buy small / add on dips,807.5,1,35,4.2,43,68,20,,94
-TITAN,Consumer Cyclical,70,GOOD - buy small / add on dips,4734.0,-8,60,3.7,10,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
-MANAPPURAM,Financial Services,63,DIP WITH INTACT FUNDAMENTALS - small tranche,257.0,-31,12,0.1,43,223,13,,93
-SWIGGY,Consumer Cyclical,59,AVOID - thesis check needed,219.3,-47,n/a,n/a,53,n/a,-27,Operating cash flow negative; Low data coverage (51%) - verify manually,51
+MINDACORP,Consumer Cyclical,74,GOOD - buy small / add on dips,801.3,-1,34,4.2,43,68,20,,94
+TITAN,Consumer Cyclical,70,GOOD - buy small / add on dips,4694.6,-9,59,3.7,10,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
+MANAPPURAM,Financial Services,63,WATCH - wait for better price or data,252.5,-32,13,0.1,43,223,13,"In a downtrend (below 200-DMA, 6m < -20%)",93
+SWIGGY,Consumer Cyclical,59,AVOID - thesis check needed,209.0,-50,n/a,n/a,53,n/a,-27,Operating cash flow negative; Low data coverage (51%) - verify manually,51
