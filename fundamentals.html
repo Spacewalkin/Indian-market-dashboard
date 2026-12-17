@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long-term fundamentals</title>
+<style>
+:root{color-scheme:light;--bg:#f3f6f5;--card:#fff;--ink:#14232b;--mute:#566872;--line:#d5dedd;--good:#0b7a55;--bad:#b3362c}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101a1f;--card:#172429;--ink:#e6efee;--mute:#9db0b6;--line:#2b3c43;--good:#4fd1a1;--bad:#ff8a7d}}
+body{margin:0 auto;max-width:720px;padding:16px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+h1{font-size:1.4rem;margin:0}small,.m{color:var(--mute)}
+input,select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}input{flex:1;min-width:180px}
+details{background:var(--card);border-bottom:1px solid var(--line);padding:10px 12px}
+summary{display:flex;gap:10px;cursor:pointer}summary b:last-child{margin-left:auto;font-size:1.3rem}
+table{border-collapse:collapse;width:100%;margin:8px 0}td,th{text-align:right;padding:4px;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}.scroll{overflow-x:auto}.bad{color:var(--bad)}.good{color:var(--good)}a{color:var(--good)}
+</style></head><body>
+<h1>Long-term fundamentals</h1>
+<small id="stamp">Loading…</small>
+<div class="bar">
+<input id="q" placeholder="Search name or symbol" aria-label="Search stock">
+<select id="seg" aria-label="Segment"><option value="">All sizes</option><option>Large</option><option>Mid</option><option>Small</option></select>
+<select id="ver" aria-label="Verdict"><option>Shortlist</option><option>Watchlist</option><option>Weak</option><option>Not enough data</option><option value="">All</option></select>
+</div>
+<div id="list"></div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LABEL={roe:"ROE %",margin:"Net margin %",debt_equity:"Debt / equity",cash_conversion:"Cash flow / profit (3Y)",rev_cagr:"Sales CAGR %",pat_cagr:"Profit CAGR %",q_sales:"Quarter sales YoY %",q_profit:"Quarter profit YoY %",pe:"P/E",pb:"Price / book",ev_ebitda:"EV / EBITDA"};
+let data=[];
+function card(s,open){
+ const t=(s.dma200==null)?"200-day average unavailable":s.price>s.dma200?"Above its 200-day average":"Below its 200-day average";
+ const rows=Object.entries(LABEL).map(([k,l])=>`<tr><td>${l}</td><td>${s.metrics[k]??"N/A"}</td></tr>`).join("");
+ const hist=s.years.map((y,i)=>`<tr><td>${y}</td><td>${s.revenue[i]??"N/A"}</td><td>${s.profit[i]??"N/A"}</td></tr>`).join("");
+ const g=encodeURIComponent(s.name+" share news order results");
+ return `<details ${open?"open":""}><summary><span><b>${esc(s.sym)}</b><br><small>${esc(s.seg)} cap, ${esc(s.verdict)}</small></span><b>${s.score??"–"}</b></summary>
+ <p>${esc(s.name)}<br><small>${esc(s.industry)}</small></p><p class="m">${esc(s.about)}</p>
+ <p>₹${s.price}, ${s.from_high}% from 52-week high. ${t}.</p>
+ <p>${Object.entries(s.pillars).map(([p,v])=>`${p} <b>${v}</b>`).join(", ")}<br><small>Out of 100. Data available: ${s.cover}%</small></p>
+ <p class="${s.flags.length?"bad":"good"}">${s.flags.length?esc(s.flags.join(". ")):"No automatic red flags"}</p>
+ <table>${rows}</table><div class="scroll"><table><tr><th>Year ending</th><th>Sales ₹ cr</th><th>Profit ₹ cr</th></tr>${hist}</table></div>
+ <p><a target="_blank" rel="noopener" href="https://www.screener.in/company/${encodeURIComponent(s.sym)}/">Check on Screener</a>, <a target="_blank" rel="noopener" href="https://news.google.com/search?q=${g}">read news</a></p>
+ <small>Check governance, pledging, order book and concall commentary yourself before buying.</small></details>`;
+}
+function draw(){
+ const q=$("q").value.trim().toLowerCase(),seg=$("seg").value,ver=$("ver").value;
+ // A search looks across every stock and ignores the filters
+ const hit=data.filter(s=>q?(s.sym+" "+s.name).toLowerCase().includes(q):(!seg||s.seg===seg)&&(!ver||s.verdict===ver))
+  .sort((a,b)=>(b.score??-1)-(a.score??-1));
+ $("list").innerHTML=hit.slice(0,50).map(s=>card(s,q&&hit.length===1)).join("")||"<p>No stock found. Search covers the Nifty 500 only.</p>";
+}
+["q","seg","ver"].forEach(i=>$(i).addEventListener("input",draw));
+fetch("fundamentals.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+ data=j.stocks;$("stamp").textContent=`${data.length} stocks, updated ${j.updated}. Source: Yahoo Finance.`;draw();
+}).catch(()=>$("stamp").textContent="No data yet. Run the Fundamentals scan workflow, then reload.");
+</script></body></html>
