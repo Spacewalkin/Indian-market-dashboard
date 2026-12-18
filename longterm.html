@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Long-term scanner</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--line:#ddd;--ok:#12803c;--bad:#c0392b}
+@media(prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#eee;--mut:#9aa;--line:#333;--ok:#3ecf74;--bad:#ff6b5b}}
+body{margin:0;padding:16px;background:var(--bg);color:var(--fg);font:14px system-ui,sans-serif}
+h1{font-size:20px;margin:0 0 4px}.m{color:var(--mut)}
+input,button{font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}
+button.on{background:var(--fg);color:var(--bg)}.bar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.w{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:760px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}.ok{color:var(--ok)}.bad{color:var(--bad)}a{color:inherit}
+</style></head><body>
+<h1>Long-term scanner (Nifty 500)</h1>
+<div class="m" id="info">Loading…</div>
+<div class="bar"><input id="q" placeholder="Search stock"><button id="a" class="on">All 7 rules</button><button id="n">Near misses (6/7)</button></div>
+<div class="w"><table><thead><tr><th>Stock</th><th>Sales 5Y %</th><th>Profit 5Y %</th><th>Promoter %</th><th>Pledge %</th><th>CFO Cr (last / prev)</th><th>PE</th><th>PEG</th><th>ROCE %</th><th>Latest qtr YoY (sales / profit)</th><th>Failed rule</th></tr></thead><tbody id="t"></tbody></table></div>
+<p class="m">Source: Screener.in company pages. PEG = Stock P/E ÷ 5-year profit CAGR (my calculation). A filter, not a recommendation: check results, order book and news before buying.</p>
+<script>
+let D=[],mode="all";const $=i=>document.getElementById(i),f=v=>v==null?"–":v;
+function draw(){const q=$("q").value.toLowerCase();
+$("t").innerHTML=D.filter(r=>(mode=="all"?r.passed_all:!r.passed_all)&&(r.symbol+r.name).toLowerCase().includes(q)).map(r=>{
+const fail=Object.keys(r.checks).filter(k=>!r.checks[k]).join(", ")||"–",c=v=>v!=null&&v<0?"bad":"";
+return `<tr><td><a target="_blank" href="https://www.screener.in/company/${encodeURIComponent(r.symbol)}/">${r.symbol}</a> <span class="m">${r.name}</span></td><td>${f(r.sales_g)}</td><td>${f(r.profit_g)}</td><td>${f(r.promoter)}</td><td>${f(r.pledge)}</td><td>${f(r.cfo_last)} / ${f(r.cfo_prev)}</td><td>${f(r.pe)}</td><td class="ok">${f(r.peg)}</td><td>${f(r.roce)}</td><td class="${r.weak_quarter?"bad":"ok"}">${f(r.q_sales_yoy)} / ${f(r.q_profit_yoy)}${r.weak_quarter?" ⚠":""}</td><td>${fail}</td></tr>`}).join("")||'<tr><td colspan="11" class="m">No stocks</td></tr>'}
+fetch("longterm_scan.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j.results;
+$("info").textContent=`Scanned ${j.scanned} stocks (${j.failed} failed) · updated ${new Date(j.generated_at).toLocaleString()} · ${D.filter(r=>r.passed_all).length} pass all rules`;draw()}).catch(()=>$("info").textContent="No scan results yet. Run the 'Long-term scan' workflow on GitHub.");
+$("q").oninput=draw;$("a").onclick=()=>{mode="all";$("a").className="on";$("n").className="";draw()};$("n").onclick=()=>{mode="near";$("n").className="on";$("a").className="";draw()};
+</script></body></html>
