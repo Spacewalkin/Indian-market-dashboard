@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T10:31:16.018792Z",
+ "generated_at": "2026-12-19T09:50:08.566664Z",
  "scanned": 500,
  "failed": 0,
  "results": [
   {
-   "mcap": 87273.0,
-   "price": 1550.0,
+   "mcap": 87695.0,
+   "price": 1558.0,
    "pe": 16.7,
    "roce": 27.3,
    "sales_g": 133.0,
@@ -34,9 +34,9 @@
    "industry": "Metals & Mining"
   },
   {
-   "mcap": 17230.0,
-   "price": 1157.0,
-   "pe": 3.06,
+   "mcap": 17202.0,
+   "price": 1155.0,
+   "pe": 3.02,
    "roce": 34.9,
    "sales_g": 23.0,
    "profit_g": 64.0,
@@ -64,9 +64,9 @@
    "industry": "Oil Gas & Consumable Fuels"
   },
   {
-   "mcap": 15786.0,
+   "mcap": 15765.0,
    "price": 228.0,
-   "pe": 11.2,
+   "pe": 11.1,
    "roce": 44.6,
    "sales_g": 64.0,
    "profit_g": 158.0,
@@ -94,7 +94,7 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 60948.0,
+   "mcap": 60953.0,
    "price": 2119.0,
    "pe": 15.6,
    "roce": 38.4,
@@ -126,7 +126,7 @@
   {
    "mcap": 33138.0,
    "price": 730.0,
-   "pe": 18.8,
+   "pe": 18.7,
    "roce": 32.7,
    "sales_g": 62.0,
    "profit_g": 132.0,
@@ -154,7 +154,7 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 26710.0,
+   "mcap": 26724.0,
    "price": 152.0,
    "pe": 6.45,
    "roce": 18.0,
@@ -184,7 +184,7 @@
    "industry": "Oil Gas & Consumable Fuels"
   },
   {
-   "mcap": 74976.0,
+   "mcap": 74961.0,
    "price": 726.0,
    "pe": 47.6,
    "roce": 21.2,
@@ -214,9 +214,9 @@
    "industry": "Consumer Durables"
   },
   {
-   "mcap": 12064.0,
-   "price": 293.0,
-   "pe": 16.9,
+   "mcap": 11949.0,
+   "price": 290.0,
+   "pe": 16.7,
    "roce": 29.8,
    "sales_g": 44.0,
    "profit_g": 68.0,
@@ -244,9 +244,9 @@
    "industry": "Consumer Services"
   },
   {
-   "mcap": 20208.0,
-   "price": 729.0,
-   "pe": 34.9,
+   "mcap": 20077.0,
+   "price": 724.0,
+   "pe": 34.7,
    "roce": 59.3,
    "sales_g": 29.0,
    "profit_g": 118.0,
@@ -256,7 +256,7 @@
    "cfo_prev": 247.0,
    "q_sales_yoy": -28.7,
    "q_profit_yoy": -50.1,
-   "peg": 0.3,
+   "peg": 0.29,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -274,9 +274,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 43325.0,
-   "price": 2120.0,
-   "pe": 47.9,
+   "mcap": 43241.0,
+   "price": 2116.0,
+   "pe": 47.8,
    "roce": 15.5,
    "sales_g": 25.0,
    "profit_g": 155.0,
@@ -304,9 +304,9 @@
    "industry": "Healthcare"
   },
   {
-   "mcap": 58236.0,
-   "price": 706.0,
-   "pe": 17.6,
+   "mcap": 58384.0,
+   "price": 707.0,
+   "pe": 17.7,
    "roce": 19.3,
    "sales_g": 29.0,
    "profit_g": 55.0,
@@ -334,9 +334,9 @@
    "industry": "Metals & Mining"
   },
   {
-   "mcap": 25948.0,
-   "price": 1407.0,
-   "pe": 41.6,
+   "mcap": 25686.0,
+   "price": 1393.0,
+   "pe": 41.1,
    "roce": 32.8,
    "sales_g": 30.0,
    "profit_g": 112.0,
@@ -364,9 +364,9 @@
    "industry": "Construction"
   },
   {
-   "mcap": 29021.0,
-   "price": 575.0,
-   "pe": 33.9,
+   "mcap": 28829.0,
+   "price": 571.0,
+   "pe": 33.7,
    "roce": 22.1,
    "sales_g": 23.0,
    "profit_g": 74.0,
@@ -424,8 +424,8 @@
    "industry": "Realty"
   },
   {
-   "mcap": 33399.0,
-   "price": 25348.0,
+   "mcap": 33343.0,
+   "price": 25305.0,
    "pe": 32.0,
    "roce": 36.0,
    "sales_g": 35.0,
@@ -454,8 +454,8 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 7748.0,
-   "price": 944.0,
+   "mcap": 7730.0,
+   "price": 942.0,
    "pe": 42.8,
    "roce": 21.0,
    "sales_g": 52.0,
@@ -484,9 +484,9 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 10288.0,
-   "price": 1394.0,
-   "pe": 25.9,
+   "mcap": 10237.0,
+   "price": 1387.0,
+   "pe": 25.7,
    "roce": 16.2,
    "sales_g": 25.0,
    "profit_g": 44.0,
@@ -496,7 +496,7 @@
    "cfo_prev": 282.0,
    "q_sales_yoy": 37.7,
    "q_profit_yoy": 6.2,
-   "peg": 0.59,
+   "peg": 0.58,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -514,8 +514,8 @@
    "industry": "Metals & Mining"
   },
   {
-   "mcap": 16222.0,
-   "price": 460.0,
+   "mcap": 16252.0,
+   "price": 461.0,
    "pe": 14.7,
    "roce": 16.9,
    "sales_g": 21.0,
@@ -544,9 +544,9 @@
    "industry": "Metals & Mining"
   },
   {
-   "mcap": 12909.0,
-   "price": 535.0,
-   "pe": 31.7,
+   "mcap": 12951.0,
+   "price": 537.0,
+   "pe": 31.8,
    "roce": 18.2,
    "sales_g": 34.0,
    "profit_g": 43.0,
@@ -574,9 +574,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 15119.0,
-   "price": 2491.0,
-   "pe": 74.3,
+   "mcap": 15284.0,
+   "price": 2518.0,
+   "pe": 75.0,
    "roce": 24.3,
    "sales_g": 42.0,
    "profit_g": 91.0,
@@ -604,7 +604,7 @@
    "industry": "Fast Moving Consumer Goods"
   },
   {
-   "mcap": 147598.0,
+   "mcap": 147479.0,
    "price": 436.0,
    "pe": 42.7,
    "roce": 19.7,
@@ -634,9 +634,9 @@
    "industry": "Fast Moving Consumer Goods"
   },
   {
-   "mcap": 16279.0,
-   "price": 1367.0,
-   "pe": 34.4,
+   "mcap": 16444.0,
+   "price": 1381.0,
+   "pe": 34.7,
    "roce": 31.6,
    "sales_g": 22.0,
    "profit_g": 40.0,
@@ -646,7 +646,7 @@
    "cfo_prev": 412.0,
    "q_sales_yoy": 19.1,
    "q_profit_yoy": 82.2,
-   "peg": 0.86,
+   "peg": 0.87,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -664,9 +664,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 18199.0,
+   "mcap": 18202.0,
    "price": 1609.0,
-   "pe": 27.0,
+   "pe": 26.9,
    "roce": 28.1,
    "sales_g": 29.0,
    "profit_g": 31.0,
@@ -694,39 +694,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 66906.0,
-   "price": 1840.0,
-   "pe": 25.2,
-   "roce": 17.3,
-   "sales_g": 24.0,
-   "profit_g": 27.0,
-   "promoter": 67.71,
-   "pledge": 0.0,
-   "cfo_last": 1380.0,
-   "cfo_prev": 2163.0,
-   "q_sales_yoy": -6.1,
-   "q_profit_yoy": 0.3,
-   "peg": 0.93,
-   "checks": {
-    "Market cap": true,
-    "Sales growth": true,
-    "Profit growth": true,
-    "Promoter holding": true,
-    "No pledge": true,
-    "Operating cash flow": true,
-    "PEG": true
-   },
-   "score": 7,
-   "passed_all": true,
-   "weak_quarter": true,
-   "symbol": "OBEROIRLTY",
-   "name": "Oberoi Realty Ltd.",
-   "industry": "Realty"
-  },
-  {
-   "mcap": 25655.0,
-   "price": 1494.0,
-   "pe": 32.0,
+   "mcap": 25463.0,
+   "price": 1483.0,
+   "pe": 31.8,
    "roce": 31.5,
    "sales_g": 42.0,
    "profit_g": 34.0,
@@ -754,9 +724,39 @@
    "industry": "Information Technology"
   },
   {
-   "mcap": 123432.0,
+   "mcap": 66914.0,
+   "price": 1840.0,
+   "pe": 25.3,
+   "roce": 17.3,
+   "sales_g": 24.0,
+   "profit_g": 27.0,
+   "promoter": 67.71,
+   "pledge": 0.0,
+   "cfo_last": 1380.0,
+   "cfo_prev": 2163.0,
+   "q_sales_yoy": -6.1,
+   "q_profit_yoy": 0.3,
+   "peg": 0.94,
+   "checks": {
+    "Market cap": true,
+    "Sales growth": true,
+    "Profit growth": true,
+    "Promoter holding": true,
+    "No pledge": true,
+    "Operating cash flow": true,
+    "PEG": true
+   },
+   "score": 7,
+   "passed_all": true,
+   "weak_quarter": true,
+   "symbol": "OBEROIRLTY",
+   "name": "Oberoi Realty Ltd.",
+   "industry": "Realty"
+  },
+  {
+   "mcap": 123438.0,
    "price": 4161.0,
-   "pe": 22.1,
+   "pe": 22.0,
    "roce": 29.6,
    "sales_g": 28.0,
    "profit_g": 23.0,
@@ -784,9 +784,9 @@
    "industry": "Information Technology"
   },
   {
-   "mcap": 14767.0,
-   "price": 1570.0,
-   "pe": 20.3,
+   "mcap": 14640.0,
+   "price": 1557.0,
+   "pe": 20.2,
    "roce": 34.4,
    "sales_g": 21.0,
    "profit_g": 21.0,
@@ -796,7 +796,7 @@
    "cfo_prev": 655.0,
    "q_sales_yoy": 18.3,
    "q_profit_yoy": -1.1,
-   "peg": 0.97,
+   "peg": 0.96,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -814,9 +814,9 @@
    "industry": "Services"
   },
   {
-   "mcap": 65791.0,
-   "price": 15711.0,
-   "pe": 46.9,
+   "mcap": 67473.0,
+   "price": 16113.0,
+   "pe": 48.2,
    "roce": 31.8,
    "sales_g": 29.0,
    "profit_g": 44.0,
@@ -826,7 +826,7 @@
    "cfo_prev": 1291.0,
    "q_sales_yoy": 21.3,
    "q_profit_yoy": 77.4,
-   "peg": 1.07,
+   "peg": 1.1,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -844,9 +844,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 426839.0,
+   "mcap": 426833.0,
    "price": 13576.0,
-   "pe": 31.8,
+   "pe": 31.7,
    "roce": 18.9,
    "sales_g": 21.0,
    "profit_g": 27.0,
@@ -856,7 +856,7 @@
    "cfo_prev": 16180.0,
    "q_sales_yoy": 26.0,
    "q_profit_yoy": -26.4,
-   "peg": 1.18,
+   "peg": 1.17,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -874,9 +874,9 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 126405.0,
+   "mcap": 126358.0,
    "price": 802.0,
-   "pe": 90.5,
+   "pe": 90.4,
    "roce": 26.7,
    "sales_g": 33.0,
    "profit_g": 70.0,
@@ -904,7 +904,7 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 78125.0,
+   "mcap": 78090.0,
    "price": 335.0,
    "pe": 51.8,
    "roce": 13.6,
@@ -934,9 +934,9 @@
    "industry": "Services"
   },
   {
-   "mcap": 54627.0,
-   "price": 4453.0,
-   "pe": 88.4,
+   "mcap": 54416.0,
+   "price": 4436.0,
+   "pe": 88.1,
    "roce": 28.6,
    "sales_g": 30.0,
    "profit_g": 66.0,
@@ -946,7 +946,7 @@
    "cfo_prev": 27.0,
    "q_sales_yoy": 89.8,
    "q_profit_yoy": 165.7,
-   "peg": 1.34,
+   "peg": 1.33,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -964,7 +964,7 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 79529.0,
+   "mcap": 79517.0,
    "price": 1377.0,
    "pe": 59.4,
    "roce": 19.6,
@@ -994,8 +994,8 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 206853.0,
-   "price": 4354.0,
+   "mcap": 206677.0,
+   "price": 4350.0,
    "pe": 53.6,
    "roce": 17.4,
    "sales_g": 24.0,
@@ -1024,9 +1024,9 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 20340.0,
-   "price": 824.0,
-   "pe": 44.2,
+   "mcap": 20464.0,
+   "price": 829.0,
+   "pe": 44.4,
    "roce": 12.7,
    "sales_g": 21.0,
    "profit_g": 31.0,
@@ -1054,9 +1054,9 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 423744.0,
-   "price": 1839.0,
-   "pe": 30.6,
+   "mcap": 420565.0,
+   "price": 1825.0,
+   "pe": 30.4,
    "roce": 14.1,
    "sales_g": 25.0,
    "profit_g": 21.0,
@@ -1066,7 +1066,7 @@
    "cfo_prev": 17226.0,
    "q_sales_yoy": 23.7,
    "q_profit_yoy": 18.0,
-   "peg": 1.46,
+   "peg": 1.45,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -1114,9 +1114,39 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 156175.0,
-   "price": 302.0,
-   "pe": 6.67,
+   "mcap": 20792.0,
+   "price": 1445.0,
+   "pe": 41.8,
+   "roce": 16.8,
+   "sales_g": 39.0,
+   "profit_g": 28.0,
+   "promoter": 55.82,
+   "pledge": 0.0,
+   "cfo_last": 502.0,
+   "cfo_prev": 426.0,
+   "q_sales_yoy": 21.2,
+   "q_profit_yoy": 17.1,
+   "peg": 1.49,
+   "checks": {
+    "Market cap": true,
+    "Sales growth": true,
+    "Profit growth": true,
+    "Promoter holding": true,
+    "No pledge": true,
+    "Operating cash flow": true,
+    "PEG": true
+   },
+   "score": 7,
+   "passed_all": true,
+   "weak_quarter": false,
+   "symbol": "AFFLE",
+   "name": "Affle 3i Ltd.",
+   "industry": "Information Technology"
+  },
+  {
+   "mcap": 156692.0,
+   "price": 303.0,
+   "pe": 6.61,
    "roce": 5.63,
    "sales_g": 13.0,
    "profit_g": 73.0,
@@ -1144,9 +1174,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 117646.0,
+   "mcap": 117510.0,
    "price": 130.0,
-   "pe": 5.74,
+   "pe": 5.76,
    "roce": 6.52,
    "sales_g": 12.0,
    "profit_g": 44.0,
@@ -1174,9 +1204,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 78329.0,
+   "mcap": 78301.0,
    "price": 172.0,
-   "pe": 6.23,
+   "pe": 6.26,
    "roce": 5.93,
    "sales_g": 13.0,
    "profit_g": 39.0,
@@ -1204,9 +1234,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 171130.0,
+   "mcap": 170900.0,
    "price": 149.0,
-   "pe": 7.47,
+   "pe": 7.48,
    "roce": 6.13,
    "sales_g": 10.0,
    "profit_g": 48.0,
@@ -1234,9 +1264,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 57895.0,
+   "mcap": 57930.0,
    "price": 330.0,
-   "pe": 6.51,
+   "pe": 6.46,
    "roce": 17.4,
    "sales_g": 2.0,
    "profit_g": 37.0,
@@ -1246,7 +1276,7 @@
    "cfo_prev": 1976.0,
    "q_sales_yoy": 17.5,
    "q_profit_yoy": 3.2,
-   "peg": 0.18,
+   "peg": 0.17,
    "checks": {
     "Market cap": true,
     "Sales growth": false,
@@ -1264,9 +1294,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 56711.0,
+   "mcap": 56518.0,
    "price": 29.4,
-   "pe": 8.55,
+   "pe": 8.48,
    "roce": 6.12,
    "sales_g": 13.0,
    "profit_g": 48.0,
@@ -1294,9 +1324,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 14687.0,
-   "price": 408.0,
-   "pe": 24.6,
+   "mcap": 14796.0,
+   "price": 411.0,
+   "pe": 24.8,
    "roce": 12.1,
    "sales_g": 59.0,
    "profit_g": 120.0,
@@ -1324,9 +1354,9 @@
    "industry": "Realty"
   },
   {
-   "mcap": 55925.0,
+   "mcap": 55843.0,
    "price": 304.0,
-   "pe": 7.81,
+   "pe": 7.8,
    "roce": 39.6,
    "sales_g": 15.0,
    "profit_g": 35.0,
@@ -1354,9 +1384,9 @@
    "industry": "Metals & Mining"
   },
   {
-   "mcap": 80374.0,
+   "mcap": 80460.0,
    "price": 74.8,
-   "pe": 9.68,
+   "pe": 9.69,
    "roce": 5.92,
    "sales_g": 8.0,
    "profit_g": 43.0,
@@ -1384,9 +1414,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 273369.0,
+   "mcap": 272992.0,
    "price": 217.0,
-   "pe": 5.54,
+   "pe": 5.49,
    "roce": 14.2,
    "sales_g": 15.0,
    "profit_g": 21.0,
@@ -1414,8 +1444,8 @@
    "industry": "Oil Gas & Consumable Fuels"
   },
   {
-   "mcap": 8519.0,
-   "price": 284.0,
+   "mcap": 8492.0,
+   "price": 283.0,
    "pe": 27.9,
    "roce": 23.3,
    "sales_g": 28.0,
@@ -1444,9 +1474,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 86757.0,
-   "price": 148.0,
-   "pe": 22.9,
+   "mcap": 86093.0,
+   "price": 147.0,
+   "pe": 22.8,
    "roce": 13.6,
    "sales_g": 24.0,
    "profit_g": 84.0,
@@ -1474,9 +1504,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 12045.0,
+   "mcap": 12022.0,
    "price": 337.0,
-   "pe": 27.2,
+   "pe": 27.1,
    "roce": 6.99,
    "sales_g": 9.0,
    "profit_g": 101.0,
@@ -1504,8 +1534,8 @@
    "industry": "Construction Materials"
   },
   {
-   "mcap": 14945.0,
-   "price": 394.0,
+   "mcap": 14901.0,
+   "price": 393.0,
    "pe": 16.1,
    "roce": 14.7,
    "sales_g": 9.0,
@@ -1534,9 +1564,9 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 124298.0,
-   "price": 923.0,
-   "pe": 9.42,
+   "mcap": 124911.0,
+   "price": 927.0,
+   "pe": 9.45,
    "roce": 6.32,
    "sales_g": 12.0,
    "profit_g": 30.0,
@@ -1546,7 +1576,7 @@
    "cfo_prev": 17396.0,
    "q_sales_yoy": 15.2,
    "q_profit_yoy": 13.9,
-   "peg": 0.31,
+   "peg": 0.32,
    "checks": {
     "Market cap": true,
     "Sales growth": false,
@@ -1564,9 +1594,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 369784.0,
-   "price": 192.0,
-   "pe": 20.2,
+   "mcap": 366641.0,
+   "price": 190.0,
+   "pe": 20.1,
    "roce": 17.2,
    "sales_g": 16.0,
    "profit_g": 58.0,
@@ -1596,7 +1626,7 @@
   {
    "mcap": 98962.0,
    "price": 2465.0,
-   "pe": 8.15,
+   "pe": 8.11,
    "roce": 15.8,
    "sales_g": 22.0,
    "profit_g": 23.0,
@@ -1624,8 +1654,8 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 31899.0,
-   "price": 114.0,
+   "mcap": 31865.0,
+   "price": 113.0,
    "pe": 16.2,
    "roce": 8.69,
    "sales_g": 26.0,
@@ -1654,9 +1684,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 1024615.0,
-   "price": 1110.0,
-   "pe": 12.1,
+   "mcap": 1026461.0,
+   "price": 1112.0,
+   "pe": 12.0,
    "roce": 6.13,
    "sales_g": 13.0,
    "profit_g": 30.0,
@@ -1684,7 +1714,7 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 430541.0,
+   "mcap": 430510.0,
    "price": 3462.0,
    "pe": 21.4,
    "roce": 15.1,
@@ -1714,8 +1744,8 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 37255.0,
-   "price": 385.0,
+   "mcap": 37129.0,
+   "price": 384.0,
    "pe": 24.1,
    "roce": 42.4,
    "sales_g": 11.0,
@@ -1744,7 +1774,7 @@
    "industry": "Metals & Mining"
   },
   {
-   "mcap": 45697.0,
+   "mcap": 45629.0,
    "price": 33.5,
    "pe": 20.2,
    "roce": 34.2,
@@ -1774,13 +1804,13 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 24939.0,
-   "price": 259.0,
-   "pe": 19.0,
+   "mcap": 24799.0,
+   "price": 258.0,
+   "pe": 18.9,
    "roce": 11.7,
    "sales_g": 45.0,
    "profit_g": 40.0,
-   "promoter": 59.92,
+   "promoter": 51.42,
    "pledge": 0.0,
    "cfo_last": -8728.0,
    "cfo_prev": -4313.0,
@@ -1804,9 +1834,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 32924.0,
-   "price": 1784.0,
-   "pe": 29.1,
+   "mcap": 32875.0,
+   "price": 1781.0,
+   "pe": 29.0,
    "roce": 17.5,
    "sales_g": 27.0,
    "profit_g": 59.0,
@@ -1834,9 +1864,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 26404.0,
+   "mcap": 26377.0,
    "price": 318.0,
-   "pe": 41.5,
+   "pe": 41.4,
    "roce": 5.36,
    "sales_g": 87.0,
    "profit_g": 80.0,
@@ -1864,9 +1894,9 @@
    "industry": "Realty"
   },
   {
-   "mcap": 16128.0,
-   "price": 155.0,
-   "pe": 18.6,
+   "mcap": 16224.0,
+   "price": 156.0,
+   "pe": 18.7,
    "roce": 15.4,
    "sales_g": 33.0,
    "profit_g": 35.0,
@@ -1894,9 +1924,9 @@
    "industry": "Chemicals"
   },
   {
-   "mcap": 25810.0,
-   "price": 1655.0,
-   "pe": 20.7,
+   "mcap": 25831.0,
+   "price": 1656.0,
+   "pe": 20.6,
    "roce": 30.2,
    "sales_g": 20.0,
    "profit_g": 36.0,
@@ -1924,9 +1954,9 @@
    "industry": "Fast Moving Consumer Goods"
   },
   {
-   "mcap": 16763.0,
-   "price": 1857.0,
-   "pe": 78.8,
+   "mcap": 16795.0,
+   "price": 1860.0,
+   "pe": 79.0,
    "roce": 16.2,
    "sales_g": 66.0,
    "profit_g": 128.0,
@@ -1954,7 +1984,7 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 17646.0,
+   "mcap": 17645.0,
    "price": 2625.0,
    "pe": 66.4,
    "roce": 12.7,
@@ -1984,9 +2014,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 9587.0,
-   "price": 427.0,
-   "pe": 30.8,
+   "mcap": 9561.0,
+   "price": 426.0,
+   "pe": 30.7,
    "roce": 20.9,
    "sales_g": 18.0,
    "profit_g": 44.0,
@@ -2014,9 +2044,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 55389.0,
-   "price": 1839.0,
-   "pe": 40.5,
+   "mcap": 55567.0,
+   "price": 1845.0,
+   "pe": 40.6,
    "roce": 7.63,
    "sales_g": 46.0,
    "profit_g": 58.0,
@@ -2044,9 +2074,9 @@
    "industry": "Realty"
   },
   {
-   "mcap": 145090.0,
-   "price": 342.0,
-   "pe": 24.2,
+   "mcap": 145790.0,
+   "price": 343.0,
+   "pe": 24.3,
    "roce": 8.58,
    "sales_g": 26.0,
    "profit_g": 34.0,
@@ -2074,7 +2104,7 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 11939.0,
+   "mcap": 11942.0,
    "price": 362.0,
    "pe": 33.0,
    "roce": 8.35,
@@ -2104,9 +2134,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 28604.0,
-   "price": 404.0,
-   "pe": 38.0,
+   "mcap": 28665.0,
+   "price": 405.0,
+   "pe": 38.1,
    "roce": 8.91,
    "sales_g": 4.0,
    "profit_g": 52.0,
@@ -2134,9 +2164,9 @@
    "industry": "Power"
   },
   {
-   "mcap": 9168.0,
-   "price": 576.0,
-   "pe": 25.4,
+   "mcap": 9186.0,
+   "price": 577.0,
+   "pe": 25.5,
    "roce": 11.4,
    "sales_g": 45.0,
    "profit_g": 35.0,
@@ -2164,7 +2194,7 @@
    "industry": "Chemicals"
   },
   {
-   "mcap": 15571.0,
+   "mcap": 15560.0,
    "price": 568.0,
    "pe": 27.0,
    "roce": 26.3,
@@ -2194,9 +2224,9 @@
    "industry": "Information Technology"
   },
   {
-   "mcap": 79996.0,
-   "price": 2236.0,
-   "pe": 60.6,
+   "mcap": 78744.0,
+   "price": 2201.0,
+   "pe": 59.7,
    "roce": 12.4,
    "sales_g": 34.0,
    "profit_g": 81.0,
@@ -2206,7 +2236,7 @@
    "cfo_prev": 2084.0,
    "q_sales_yoy": 3.4,
    "q_profit_yoy": 11.2,
-   "peg": 0.75,
+   "peg": 0.74,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -2224,39 +2254,9 @@
    "industry": "Realty"
   },
   {
-   "mcap": 14912.0,
-   "price": 855.0,
-   "pe": 39.6,
-   "roce": 12.6,
-   "sales_g": 30.0,
-   "profit_g": 52.0,
-   "promoter": 16.82,
-   "pledge": 0.0,
-   "cfo_last": 409.0,
-   "cfo_prev": 397.0,
-   "q_sales_yoy": 19.8,
-   "q_profit_yoy": 139.4,
-   "peg": 0.76,
-   "checks": {
-    "Market cap": true,
-    "Sales growth": true,
-    "Profit growth": true,
-    "Promoter holding": false,
-    "No pledge": true,
-    "Operating cash flow": true,
-    "PEG": true
-   },
-   "score": 6,
-   "passed_all": false,
-   "weak_quarter": false,
-   "symbol": "FRACTAL",
-   "name": "Fractal Analytics Ltd.",
-   "industry": "Information Technology"
-  },
-  {
-   "mcap": 10172.0,
-   "price": 353.0,
-   "pe": 18.2,
+   "mcap": 10115.0,
+   "price": 351.0,
+   "pe": 18.1,
    "roce": 15.5,
    "sales_g": 12.0,
    "profit_g": 24.0,
@@ -2266,7 +2266,7 @@
    "cfo_prev": 716.0,
    "q_sales_yoy": 20.7,
    "q_profit_yoy": -71.4,
-   "peg": 0.76,
+   "peg": 0.75,
    "checks": {
     "Market cap": true,
     "Sales growth": false,
@@ -2284,9 +2284,39 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 21245.0,
-   "price": 4580.0,
-   "pe": 35.2,
+   "mcap": 14990.0,
+   "price": 860.0,
+   "pe": 39.9,
+   "roce": 12.6,
+   "sales_g": 30.0,
+   "profit_g": 52.0,
+   "promoter": 16.82,
+   "pledge": 0.0,
+   "cfo_last": 409.0,
+   "cfo_prev": 397.0,
+   "q_sales_yoy": 19.8,
+   "q_profit_yoy": 139.4,
+   "peg": 0.77,
+   "checks": {
+    "Market cap": true,
+    "Sales growth": true,
+    "Profit growth": true,
+    "Promoter holding": false,
+    "No pledge": true,
+    "Operating cash flow": true,
+    "PEG": true
+   },
+   "score": 6,
+   "passed_all": false,
+   "weak_quarter": false,
+   "symbol": "FRACTAL",
+   "name": "Fractal Analytics Ltd.",
+   "industry": "Information Technology"
+  },
+  {
+   "mcap": 21273.0,
+   "price": 4586.0,
+   "pe": 35.4,
    "roce": 20.8,
    "sales_g": 23.0,
    "profit_g": 45.0,
@@ -2296,7 +2326,7 @@
    "cfo_prev": 434.0,
    "q_sales_yoy": 62.2,
    "q_profit_yoy": 14.1,
-   "peg": 0.78,
+   "peg": 0.79,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -2314,9 +2344,9 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 42886.0,
-   "price": 1595.0,
-   "pe": 66.2,
+   "mcap": 42918.0,
+   "price": 1596.0,
+   "pe": 66.3,
    "roce": 17.4,
    "sales_g": 25.0,
    "profit_g": 81.0,
@@ -2344,9 +2374,9 @@
    "industry": "Healthcare"
   },
   {
-   "mcap": 176206.0,
-   "price": 4320.0,
-   "pe": 57.2,
+   "mcap": 176088.0,
+   "price": 4317.0,
+   "pe": 57.1,
    "roce": 60.0,
    "sales_g": 52.0,
    "profit_g": 69.0,
@@ -2374,8 +2404,8 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 11068.0,
-   "price": 952.0,
+   "mcap": 11058.0,
+   "price": 951.0,
    "pe": 22.8,
    "roce": 14.9,
    "sales_g": 30.0,
@@ -2404,7 +2434,7 @@
    "industry": "Construction"
   },
   {
-   "mcap": 74611.0,
+   "mcap": 74625.0,
    "price": 1850.0,
    "pe": 30.4,
    "roce": 36.0,
@@ -2434,9 +2464,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 38655.0,
-   "price": 82.5,
-   "pe": 43.0,
+   "mcap": 38702.0,
+   "price": 82.6,
+   "pe": 43.1,
    "roce": 15.2,
    "sales_g": 24.0,
    "profit_g": 48.0,
@@ -2464,9 +2494,9 @@
    "industry": "Consumer Services"
   },
   {
-   "mcap": 689702.0,
-   "price": 1087.0,
-   "pe": 31.5,
+   "mcap": 690336.0,
+   "price": 1088.0,
+   "pe": 31.6,
    "roce": 10.9,
    "sales_g": 25.0,
    "profit_g": 34.0,
@@ -2494,9 +2524,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 22763.0,
-   "price": 364.0,
-   "pe": 30.2,
+   "mcap": 22691.0,
+   "price": 363.0,
+   "pe": 30.1,
    "roce": 20.7,
    "sales_g": 43.0,
    "profit_g": 32.0,
@@ -2524,9 +2554,9 @@
    "industry": "Consumer Services"
   },
   {
-   "mcap": 13539.0,
-   "price": 1333.0,
-   "pe": 46.2,
+   "mcap": 13527.0,
+   "price": 1332.0,
+   "pe": 46.1,
    "roce": 17.4,
    "sales_g": 21.0,
    "profit_g": 46.0,
@@ -2584,7 +2614,7 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 80407.0,
+   "mcap": 80430.0,
    "price": 1240.0,
    "pe": 48.6,
    "roce": 3.45,
@@ -2614,9 +2644,39 @@
    "industry": "Consumer Services"
   },
   {
-   "mcap": 14645.0,
-   "price": 229.0,
-   "pe": 26.7,
+   "mcap": 15523.0,
+   "price": 2042.0,
+   "pe": 22.5,
+   "roce": 24.2,
+   "sales_g": 16.0,
+   "profit_g": 21.0,
+   "promoter": 70.57,
+   "pledge": 0.0,
+   "cfo_last": 523.0,
+   "cfo_prev": 432.0,
+   "q_sales_yoy": 18.0,
+   "q_profit_yoy": 13.7,
+   "peg": 1.07,
+   "checks": {
+    "Market cap": true,
+    "Sales growth": false,
+    "Profit growth": true,
+    "Promoter holding": true,
+    "No pledge": true,
+    "Operating cash flow": true,
+    "PEG": true
+   },
+   "score": 6,
+   "passed_all": false,
+   "weak_quarter": false,
+   "symbol": "CAPLIPOINT",
+   "name": "Caplin Point Laboratories Ltd.",
+   "industry": "Healthcare"
+  },
+  {
+   "mcap": 14686.0,
+   "price": 230.0,
+   "pe": 26.8,
    "roce": 10.4,
    "sales_g": 11.0,
    "profit_g": 25.0,
@@ -2644,39 +2704,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 15524.0,
-   "price": 2042.0,
-   "pe": 22.6,
-   "roce": 24.2,
-   "sales_g": 16.0,
-   "profit_g": 21.0,
-   "promoter": 70.57,
-   "pledge": 0.0,
-   "cfo_last": 523.0,
-   "cfo_prev": 432.0,
-   "q_sales_yoy": 18.0,
-   "q_profit_yoy": 13.7,
-   "peg": 1.08,
-   "checks": {
-    "Market cap": true,
-    "Sales growth": false,
-    "Profit growth": true,
-    "Promoter holding": true,
-    "No pledge": true,
-    "Operating cash flow": true,
-    "PEG": true
-   },
-   "score": 6,
-   "passed_all": false,
-   "weak_quarter": false,
-   "symbol": "CAPLIPOINT",
-   "name": "Caplin Point Laboratories Ltd.",
-   "industry": "Healthcare"
-  },
-  {
-   "mcap": 17438.0,
-   "price": 390.0,
-   "pe": 72.7,
+   "mcap": 17450.0,
+   "price": 391.0,
+   "pe": 72.8,
    "roce": 17.9,
    "sales_g": 45.0,
    "profit_g": 67.0,
@@ -2704,7 +2734,7 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 19521.0,
+   "mcap": 19518.0,
    "price": 72.3,
    "pe": 26.5,
    "roce": 29.3,
@@ -2734,8 +2764,8 @@
    "industry": "Construction"
   },
   {
-   "mcap": 231268.0,
-   "price": 8424.0,
+   "mcap": 230922.0,
+   "price": 8411.0,
    "pe": 38.4,
    "roce": 30.5,
    "sales_g": 22.0,
@@ -2764,9 +2794,9 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 9709.0,
+   "mcap": 9727.0,
    "price": 123.0,
-   "pe": 36.4,
+   "pe": 36.5,
    "roce": 14.1,
    "sales_g": 42.0,
    "profit_g": 31.0,
@@ -2776,7 +2806,7 @@
    "cfo_prev": 542.0,
    "q_sales_yoy": 18.0,
    "q_profit_yoy": 90.5,
-   "peg": 1.17,
+   "peg": 1.18,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -2794,9 +2824,9 @@
    "industry": "Consumer Services"
   },
   {
-   "mcap": 78959.0,
-   "price": 12900.0,
-   "pe": 50.9,
+   "mcap": 79216.0,
+   "price": 12942.0,
+   "pe": 51.1,
    "roce": 29.2,
    "sales_g": 50.0,
    "profit_g": 43.0,
@@ -2806,7 +2836,7 @@
    "cfo_prev": 1150.0,
    "q_sales_yoy": 46.7,
    "q_profit_yoy": -44.9,
-   "peg": 1.18,
+   "peg": 1.19,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -2824,9 +2854,9 @@
    "industry": "Consumer Durables"
   },
   {
-   "mcap": 10217.0,
-   "price": 432.0,
-   "pe": 43.3,
+   "mcap": 10150.0,
+   "price": 429.0,
+   "pe": 43.0,
    "roce": 15.1,
    "sales_g": 25.0,
    "profit_g": 36.0,
@@ -2836,7 +2866,7 @@
    "cfo_prev": 394.0,
    "q_sales_yoy": 21.1,
    "q_profit_yoy": 10.9,
-   "peg": 1.2,
+   "peg": 1.19,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -2854,9 +2884,9 @@
    "industry": "Automobile and Auto Components"
   },
   {
-   "mcap": 105574.0,
+   "mcap": 105579.0,
    "price": 4140.0,
-   "pe": 58.6,
+   "pe": 58.7,
    "roce": 71.4,
    "sales_g": 43.0,
    "profit_g": 49.0,
@@ -2884,9 +2914,9 @@
    "industry": "Financial Services"
   },
   {
-   "mcap": 170045.0,
-   "price": 3189.0,
-   "pe": 88.8,
+   "mcap": 170416.0,
+   "price": 3196.0,
+   "pe": 89.0,
    "roce": 28.3,
    "sales_g": 51.0,
    "profit_g": 69.0,
@@ -2914,8 +2944,8 @@
    "industry": "Consumer Services"
   },
   {
-   "mcap": 45758.0,
-   "price": 1648.0,
+   "mcap": 45833.0,
+   "price": 1651.0,
    "pe": 35.0,
    "roce": 31.8,
    "sales_g": 22.0,
@@ -2944,39 +2974,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 111266.0,
-   "price": 1143.0,
-   "pe": 78.3,
-   "roce": 14.7,
-   "sales_g": 27.0,
-   "profit_g": 60.0,
-   "promoter": 23.71,
-   "pledge": 0.0,
-   "cfo_last": 1633.0,
-   "cfo_prev": 1438.0,
-   "q_sales_yoy": 20.3,
-   "q_profit_yoy": -15.7,
-   "peg": 1.3,
-   "checks": {
-    "Market cap": true,
-    "Sales growth": true,
-    "Profit growth": true,
-    "Promoter holding": false,
-    "No pledge": true,
-    "Operating cash flow": true,
-    "PEG": true
-   },
-   "score": 6,
-   "passed_all": false,
-   "weak_quarter": true,
-   "symbol": "MAXHEALTH",
-   "name": "Max Healthcare Institute Ltd.",
-   "industry": "Healthcare"
-  },
-  {
-   "mcap": 56039.0,
-   "price": 1475.0,
-   "pe": 42.1,
+   "mcap": 55796.0,
+   "price": 1469.0,
+   "pe": 41.9,
    "roce": 13.3,
    "sales_g": 17.0,
    "profit_g": 32.0,
@@ -2986,7 +2986,7 @@
    "cfo_prev": 558.0,
    "q_sales_yoy": -3.5,
    "q_profit_yoy": 31.1,
-   "peg": 1.32,
+   "peg": 1.31,
    "checks": {
     "Market cap": true,
     "Sales growth": false,
@@ -3004,9 +3004,39 @@
    "industry": "Oil Gas & Consumable Fuels"
   },
   {
-   "mcap": 17037.0,
-   "price": 872.0,
-   "pe": 67.3,
+   "mcap": 111286.0,
+   "price": 1143.0,
+   "pe": 78.4,
+   "roce": 14.7,
+   "sales_g": 27.0,
+   "profit_g": 60.0,
+   "promoter": 23.71,
+   "pledge": 0.0,
+   "cfo_last": 1633.0,
+   "cfo_prev": 1438.0,
+   "q_sales_yoy": 20.3,
+   "q_profit_yoy": -15.7,
+   "peg": 1.31,
+   "checks": {
+    "Market cap": true,
+    "Sales growth": true,
+    "Profit growth": true,
+    "Promoter holding": false,
+    "No pledge": true,
+    "Operating cash flow": true,
+    "PEG": true
+   },
+   "score": 6,
+   "passed_all": false,
+   "weak_quarter": true,
+   "symbol": "MAXHEALTH",
+   "name": "Max Healthcare Institute Ltd.",
+   "industry": "Healthcare"
+  },
+  {
+   "mcap": 16965.0,
+   "price": 868.0,
+   "pe": 67.1,
    "roce": 4.58,
    "sales_g": 8.0,
    "profit_g": 51.0,
@@ -3034,9 +3064,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 35981.0,
-   "price": 1750.0,
-   "pe": 67.2,
+   "mcap": 36604.0,
+   "price": 1780.0,
+   "pe": 68.3,
    "roce": 21.2,
    "sales_g": 24.0,
    "profit_g": 50.0,
@@ -3046,7 +3076,7 @@
    "cfo_prev": 688.0,
    "q_sales_yoy": 21.0,
    "q_profit_yoy": 25.3,
-   "peg": 1.34,
+   "peg": 1.37,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -3064,9 +3094,9 @@
    "industry": "Consumer Durables"
   },
   {
-   "mcap": 7701.0,
-   "price": 599.0,
-   "pe": 44.5,
+   "mcap": 7717.0,
+   "price": 600.0,
+   "pe": 44.6,
    "roce": 12.7,
    "sales_g": 16.0,
    "profit_g": 32.0,
@@ -3094,9 +3124,39 @@
    "industry": "Consumer Durables"
   },
   {
-   "mcap": 20219.0,
-   "price": 629.0,
-   "pe": 59.8,
+   "mcap": 152433.0,
+   "price": 1876.0,
+   "pe": 33.3,
+   "roce": 38.4,
+   "sales_g": 12.0,
+   "profit_g": 24.0,
+   "promoter": 82.5,
+   "pledge": 0.0,
+   "cfo_last": 7321.0,
+   "cfo_prev": 4345.0,
+   "q_sales_yoy": 18.5,
+   "q_profit_yoy": -23.9,
+   "peg": 1.39,
+   "checks": {
+    "Market cap": true,
+    "Sales growth": false,
+    "Profit growth": true,
+    "Promoter holding": true,
+    "No pledge": true,
+    "Operating cash flow": true,
+    "PEG": true
+   },
+   "score": 6,
+   "passed_all": false,
+   "weak_quarter": true,
+   "symbol": "HYUNDAI",
+   "name": "Hyundai Motor India Ltd.",
+   "industry": "Automobile and Auto Components"
+  },
+  {
+   "mcap": 20192.0,
+   "price": 628.0,
+   "pe": 59.6,
    "roce": 34.0,
    "sales_g": 26.0,
    "profit_g": 43.0,
@@ -3124,39 +3184,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 153798.0,
-   "price": 1893.0,
-   "pe": 33.6,
-   "roce": 38.4,
-   "sales_g": 12.0,
-   "profit_g": 24.0,
-   "promoter": 82.5,
-   "pledge": 0.0,
-   "cfo_last": 7321.0,
-   "cfo_prev": 4345.0,
-   "q_sales_yoy": 18.5,
-   "q_profit_yoy": -23.9,
-   "peg": 1.4,
-   "checks": {
-    "Market cap": true,
-    "Sales growth": false,
-    "Profit growth": true,
-    "Promoter holding": true,
-    "No pledge": true,
-    "Operating cash flow": true,
-    "PEG": true
-   },
-   "score": 6,
-   "passed_all": false,
-   "weak_quarter": true,
-   "symbol": "HYUNDAI",
-   "name": "Hyundai Motor India Ltd.",
-   "industry": "Automobile and Auto Components"
-  },
-  {
-   "mcap": 413886.0,
-   "price": 4662.0,
-   "pe": 58.3,
+   "mcap": 413939.0,
+   "price": 4663.0,
+   "pe": 58.2,
    "roce": 20.5,
    "sales_g": 32.0,
    "profit_g": 40.0,
@@ -3184,9 +3214,9 @@
    "industry": "Consumer Durables"
   },
   {
-   "mcap": 195797.0,
-   "price": 791.0,
-   "pe": 42.6,
+   "mcap": 196292.0,
+   "price": 793.0,
+   "pe": 42.7,
    "roce": 6.32,
    "sales_g": 9.0,
    "profit_g": 29.0,
@@ -3214,39 +3244,9 @@
    "industry": "Realty"
   },
   {
-   "mcap": 20836.0,
-   "price": 1448.0,
-   "pe": 41.9,
-   "roce": 16.8,
-   "sales_g": 39.0,
-   "profit_g": 28.0,
-   "promoter": 55.82,
-   "pledge": 0.0,
-   "cfo_last": 502.0,
-   "cfo_prev": 426.0,
-   "q_sales_yoy": 21.2,
-   "q_profit_yoy": 17.1,
-   "peg": 1.5,
-   "checks": {
-    "Market cap": true,
-    "Sales growth": true,
-    "Profit growth": true,
-    "Promoter holding": true,
-    "No pledge": true,
-    "Operating cash flow": true,
-    "PEG": false
-   },
-   "score": 6,
-   "passed_all": false,
-   "weak_quarter": false,
-   "symbol": "AFFLE",
-   "name": "Affle 3i Ltd.",
-   "industry": "Information Technology"
-  },
-  {
-   "mcap": 117821.0,
-   "price": 4250.0,
-   "pe": 50.8,
+   "mcap": 117849.0,
+   "price": 4251.0,
+   "pe": 50.7,
    "roce": 39.5,
    "sales_g": 23.0,
    "profit_g": 31.0,
@@ -3274,8 +3274,8 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 90977.0,
-   "price": 496.0,
+   "mcap": 90721.0,
+   "price": 495.0,
    "pe": 38.5,
    "roce": 8.16,
    "sales_g": 22.0,
@@ -3304,9 +3304,9 @@
    "industry": "Power"
   },
   {
-   "mcap": 8545.0,
-   "price": 200.0,
-   "pe": 49.6,
+   "mcap": 8499.0,
+   "price": 199.0,
+   "pe": 49.3,
    "roce": 9.14,
    "sales_g": 24.0,
    "profit_g": 28.0,
@@ -3316,7 +3316,7 @@
    "cfo_prev": 104.0,
    "q_sales_yoy": -1.8,
    "q_profit_yoy": 2.2,
-   "peg": 1.77,
+   "peg": 1.76,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -3334,9 +3334,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 180528.0,
-   "price": 19950.0,
-   "pe": 79.8,
+   "mcap": 180890.0,
+   "price": 19990.0,
+   "pe": 79.9,
    "roce": 38.1,
    "sales_g": 31.0,
    "profit_g": 45.0,
@@ -3346,7 +3346,7 @@
    "cfo_prev": 2468.0,
    "q_sales_yoy": 69.0,
    "q_profit_yoy": 80.1,
-   "peg": 1.77,
+   "peg": 1.78,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -3364,9 +3364,9 @@
    "industry": "Chemicals"
   },
   {
-   "mcap": 15383.0,
-   "price": 484.0,
-   "pe": 49.8,
+   "mcap": 15431.0,
+   "price": 485.0,
+   "pe": 49.9,
    "roce": 34.1,
    "sales_g": 25.0,
    "profit_g": 25.0,
@@ -3376,7 +3376,7 @@
    "cfo_prev": 187.0,
    "q_sales_yoy": -3.0,
    "q_profit_yoy": -41.8,
-   "peg": 1.99,
+   "peg": 2.0,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -3394,39 +3394,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 36192.0,
-   "price": 2185.0,
-   "pe": 111.0,
-   "roce": 28.4,
-   "sales_g": 41.0,
-   "profit_g": 52.0,
-   "promoter": 51.25,
-   "pledge": 0.0,
-   "cfo_last": 205.0,
-   "cfo_prev": 159.0,
-   "q_sales_yoy": 39.8,
-   "q_profit_yoy": 66.7,
-   "peg": 2.13,
-   "checks": {
-    "Market cap": true,
-    "Sales growth": true,
-    "Profit growth": true,
-    "Promoter holding": true,
-    "No pledge": true,
-    "Operating cash flow": true,
-    "PEG": false
-   },
-   "score": 6,
-   "passed_all": false,
-   "weak_quarter": false,
-   "symbol": "RUBICON",
-   "name": "Rubicon Research Ltd.",
-   "industry": "Healthcare"
-  },
-  {
-   "mcap": 183907.0,
-   "price": 1116.0,
-   "pe": 94.2,
+   "mcap": 184961.0,
+   "price": 1123.0,
+   "pe": 94.7,
    "roce": 7.39,
    "sales_g": 33.0,
    "profit_g": 44.0,
@@ -3436,7 +3406,7 @@
    "cfo_prev": 8364.0,
    "q_sales_yoy": 41.6,
    "q_profit_yoy": 16.0,
-   "peg": 2.14,
+   "peg": 2.15,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -3454,9 +3424,39 @@
    "industry": "Power"
   },
   {
-   "mcap": 231252.0,
-   "price": 3545.0,
-   "pe": 74.2,
+   "mcap": 36291.0,
+   "price": 2191.0,
+   "pe": 112.0,
+   "roce": 28.4,
+   "sales_g": 41.0,
+   "profit_g": 52.0,
+   "promoter": 51.25,
+   "pledge": 0.0,
+   "cfo_last": 205.0,
+   "cfo_prev": 159.0,
+   "q_sales_yoy": 39.8,
+   "q_profit_yoy": 66.7,
+   "peg": 2.15,
+   "checks": {
+    "Market cap": true,
+    "Sales growth": true,
+    "Profit growth": true,
+    "Promoter holding": true,
+    "No pledge": true,
+    "Operating cash flow": true,
+    "PEG": false
+   },
+   "score": 6,
+   "passed_all": false,
+   "weak_quarter": false,
+   "symbol": "RUBICON",
+   "name": "Rubicon Research Ltd.",
+   "industry": "Healthcare"
+  },
+  {
+   "mcap": 231774.0,
+   "price": 3553.0,
+   "pe": 74.4,
    "roce": 17.2,
    "sales_g": 23.0,
    "profit_g": 22.0,
@@ -3466,7 +3466,7 @@
    "cfo_prev": 2463.0,
    "q_sales_yoy": 17.8,
    "q_profit_yoy": 8.5,
-   "peg": 3.37,
+   "peg": 3.38,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -3484,9 +3484,9 @@
    "industry": "Consumer Services"
   },
   {
-   "mcap": 24128.0,
-   "price": 2652.0,
-   "pe": 91.2,
+   "mcap": 24337.0,
+   "price": 2675.0,
+   "pe": 92.0,
    "roce": 33.5,
    "sales_g": 22.0,
    "profit_g": 22.0,
@@ -3496,7 +3496,7 @@
    "cfo_prev": 122.0,
    "q_sales_yoy": 27.4,
    "q_profit_yoy": 9.8,
-   "peg": 4.15,
+   "peg": 4.18,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -3514,9 +3514,9 @@
    "industry": "Capital Goods"
   },
   {
-   "mcap": 324823.0,
-   "price": 2400.0,
-   "pe": 101.0,
+   "mcap": 322901.0,
+   "price": 2386.0,
+   "pe": 100.0,
    "roce": 5.8,
    "sales_g": 21.0,
    "profit_g": 22.0,
@@ -3526,7 +3526,7 @@
    "cfo_prev": 4513.0,
    "q_sales_yoy": 75.1,
    "q_profit_yoy": -64.2,
-   "peg": 4.59,
+   "peg": 4.55,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
@@ -3544,9 +3544,9 @@
    "industry": "Metals & Mining"
   },
   {
-   "mcap": 109853.0,
-   "price": 383.0,
-   "pe": 331.0,
+   "mcap": 110326.0,
+   "price": 385.0,
+   "pe": 332.0,
    "roce": 17.2,
    "sales_g": 33.0,
    "profit_g": 28.0,
@@ -3556,7 +3556,7 @@
    "cfo_prev": 467.0,
    "q_sales_yoy": 28.1,
    "q_profit_yoy": 206.1,
-   "peg": 11.82,
+   "peg": 11.86,
    "checks": {
     "Market cap": true,
     "Sales growth": true,
