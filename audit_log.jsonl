@@ -490,3 +490,4 @@
 {"ts":1797605164,"ist":"2026-12-18 20:16","mode":"full","state":"CONFIRMED","gate":"OK","last_candle":"2026-12-18","requested":507,"received":506,"rejected":2,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
 {"ts":1797622572,"ist":"2026-12-19 01:06","mode":"fail","state":"ERROR","gate":"BLOCKED","problems":["The Nifty 500 stock list failed to download"]}
 {"ts":1797628369,"ist":"2026-12-19 02:42","mode":"news","state":"CONFIRMED","gate":"OK","last_candle":"2026-12-18","requested":507,"received":506,"rejected":2,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
+{"ts":1797640708,"ist":"2026-12-19 06:08","mode":"news","state":"CONFIRMED","gate":"OK","last_candle":"2026-12-18","requested":507,"received":506,"rejected":2,"used":504,"segments_skipped":["Chemicals"],"problems":[]}
