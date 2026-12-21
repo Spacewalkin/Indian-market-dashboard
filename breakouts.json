@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 16:57 UTC",
+ "generated": "2026-12-21 20:27 UTC",
  "max_score": 8,
  "count": 61,
  "picks": [
@@ -20,7 +20,7 @@
    "entry": 1594.9,
    "stop": 1516.5,
    "risk_pct": 4.9,
-   "vol_ratio": 4.7,
+   "vol_ratio": 2.4,
    "above50": true,
    "symbol": "CIPLA",
    "name": "Cipla Ltd.",
@@ -620,7 +620,7 @@
    "entry": 5319.5,
    "stop": 5139.0,
    "risk_pct": 3.4,
-   "vol_ratio": 0.9,
+   "vol_ratio": 0.7,
    "above50": true,
    "symbol": "TORNTPHARM",
    "name": "Torrent Pharmaceuticals Ltd.",
