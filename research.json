@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:46:24+00:00",
+  "generated_at": "2026-12-22T19:58:15+00:00",
   "note": "Research support only. Final decision is the investor's.",
   "stocks": [
     {
@@ -7,9 +7,9 @@
       "name": "KALYAN JEWELLERS IND LTD",
       "sector": "Consumer Cyclical",
       "industry": "Luxury Goods",
-      "mcap_cr": 70679.7764608,
-      "pe": 43.04088,
-      "fwd_pe": 33.739994,
+      "mcap_cr": 72399.3952256,
+      "pe": 45.255005,
+      "fwd_pe": 34.560875,
       "roe": 26.738,
       "de": 0.92305,
       "q_rev_yoy": 31.397426637844628,
@@ -21,13 +21,13 @@
       "opm_chg": -0.0015692188333780166,
       "ocf_pat": 0.9756523091391778,
       "ocf_negative": false,
-      "price": 684.35,
+      "price": 701.0,
       "hi52": 725.7999877929688,
       "lo52": 330.79998779296875,
-      "dist_high": -5.710938066975024,
+      "dist_high": -3.4169176371001586,
       "above200": true,
-      "ret6m": 78.70478605182163,
-      "peg": 0.9338302312087069,
+      "ret6m": 82.79009126466754,
+      "peg": 0.9818686742116142,
       "scores": {
         "growth": 25.0,
         "quality": 12.0,
@@ -42,12 +42,12 @@
       "manual_overlay_missing": false,
       "flags": [],
       "verdict": "GOOD - buy small / add on dips",
-      "entry_note": "Build in 2-3 tranches over a few weeks.",
+      "entry_note": "Near 52-week high: prefer waiting for a 5-8% pullback or buy only 1/3 now.",
       "why": [
         "Latest quarter: revenue 31% YoY, profit 64% YoY; 3-yr CAGR revenue 36%, profit 46%.",
         "ROE 27%; operating margin change -0.0 pts YoY; cash flow/profit 0.98x; debt/equity 0.92.",
-        "Valuation: P/E 43, forward P/E 34, PEG 0.9.",
-        "Price: -6% from 52-week high; above 200-day average; 6-month return 79%."
+        "Valuation: P/E 45, forward P/E 35, PEG 1.0.",
+        "Price: -3% from 52-week high; above 200-day average; 6-month return 83%."
       ],
       "note": "Q2 profit +64% but Rs 52 cr one-off duty gain; gapped up 10%"
     },
@@ -56,9 +56,9 @@
       "name": "KALPATARU PROJECT INT LTD",
       "sector": "Industrials",
       "industry": "Engineering & Construction",
-      "mcap_cr": 22372.9106944,
-      "pe": 18.8748,
-      "fwd_pe": 14.001667,
+      "mcap_cr": 22309.7257984,
+      "pe": 18.821495,
+      "fwd_pe": 13.962124,
       "roe": 15.201001,
       "de": 0.34430999999999995,
       "q_rev_yoy": 7.286434854799749,
@@ -70,16 +70,16 @@
       "opm_chg": null,
       "ocf_pat": 1.4752944569972597,
       "ocf_negative": false,
-      "price": 1310.1,
+      "price": 1306.4,
       "hi52": 1458.4000244140625,
       "lo52": 1018.0999755859375,
-      "dist_high": -10.16867950709509,
+      "dist_high": -10.422382190725143,
       "above200": true,
-      "ret6m": -4.225456786494402,
+      "ret6m": -6.598981510976897,
       "auto_filled": [
         "q_pat_yoy"
       ],
-      "peg": 0.5696593718469459,
+      "peg": 0.5680505763727527,
       "scores": {
         "growth": 16.0,
         "quality": 12.3,
@@ -100,7 +100,7 @@
         "ROE 15%; operating margin change n/a YoY; cash flow/profit 1.48x; debt/equity 0.34.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 19, forward P/E 14, PEG 0.6.",
-        "Price: -10% from 52-week high; above 200-day average; 6-month return -4%."
+        "Price: -10% from 52-week high; above 200-day average; 6-month return -7%."
       ],
       "note": "FY27 order inflows above Rs 22000 cr"
     },
@@ -109,9 +109,9 @@
       "name": "BHARAT ELECTRONICS LTD",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "mcap_cr": 311506.2132736,
-      "pe": 48.702858,
-      "fwd_pe": 38.132286,
+      "mcap_cr": 311396.5846528,
+      "pe": 48.685715,
+      "fwd_pe": 38.118862,
       "roe": 26.748,
       "de": 0.0032400000000000003,
       "q_rev_yoy": 26.51253692535855,
@@ -123,16 +123,16 @@
       "opm_chg": null,
       "ocf_pat": 0.25426756845925436,
       "ocf_negative": false,
-      "price": 426.15,
+      "price": 426.0,
       "hi52": 468.45001220703125,
       "lo52": 362.0,
-      "dist_high": -9.029781429130757,
+      "dist_high": -9.061801921411949,
       "above200": true,
-      "ret6m": -0.5716299740144943,
+      "ret6m": -0.21082077989033832,
       "auto_filled": [
         "q_pat_yoy"
       ],
-      "peg": 1.8278966750495078,
+      "peg": 1.8272532706583247,
       "scores": {
         "growth": 22.0,
         "quality": 9.5,
@@ -155,7 +155,7 @@
         "ROE 27%; operating margin change n/a YoY; cash flow/profit 0.25x; debt/equity 0.00.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 49, forward P/E 38, PEG 1.8.",
-        "Price: -9% from 52-week high; above 200-day average; 6-month return -1%."
+        "Price: -9% from 52-week high; above 200-day average; 6-month return -0%."
       ],
       "note": "Defence orders flowing; Rs 909 cr new orders (Nov 9)"
     },
@@ -164,9 +164,9 @@
       "name": "HONASA CONSUMER LIMITED",
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
-      "mcap_cr": 18266.7952128,
-      "pe": 65.71009,
-      "fwd_pe": 50.04125,
+      "mcap_cr": 18580.0261632,
+      "pe": 66.83685,
+      "fwd_pe": 50.89933,
       "roe": 20.555,
       "de": 0.08662,
       "q_rev_yoy": 35.892451255707975,
@@ -178,13 +178,13 @@
       "opm_chg": 4.533982708961693,
       "ocf_pat": 0.7069244042111581,
       "ocf_negative": false,
-      "price": 559.85,
+      "price": 569.45,
       "hi52": 572.2999877929688,
       "lo52": 256.29998779296875,
-      "dist_high": -2.1754303789138896,
+      "dist_high": -0.4979884420336034,
       "above200": true,
-      "ret6m": 37.72447724477245,
-      "peg": 0.7610078534528062,
+      "ret6m": 36.42788891396683,
+      "peg": 0.7740571919783886,
       "scores": {
         "growth": 23.8,
         "quality": 13.0,
@@ -203,8 +203,8 @@
       "why": [
         "Latest quarter: revenue 36% YoY, profit 86% YoY; 3-yr CAGR revenue 17%, profit n/a.",
         "ROE 21%; operating margin change 4.5 pts YoY; cash flow/profit 0.71x; debt/equity 0.09.",
-        "Valuation: P/E 66, forward P/E 50, PEG 0.8.",
-        "Price: -2% from 52-week high; above 200-day average; 6-month return 38%."
+        "Valuation: P/E 67, forward P/E 51, PEG 0.8.",
+        "Price: -0% from 52-week high; above 200-day average; 6-month return 36%."
       ],
       "note": "Q2 revenue +36%; Ebitda ~2x; brokerages raised targets"
     },
@@ -213,9 +213,9 @@
       "name": "COFORGE LIMITED",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "mcap_cr": 102352.8402944,
-      "pe": 45.301155,
-      "fwd_pe": 30.72379,
+      "mcap_cr": 102383.8715904,
+      "pe": 45.314888,
+      "fwd_pe": 30.749987,
       "roe": 13.347000000000001,
       "de": 0.26739999999999997,
       "q_rev_yoy": 53.64007568967234,
@@ -227,16 +227,16 @@
       "opm_chg": 1.3423341495693162,
       "ocf_pat": 1.151700199267211,
       "ocf_negative": false,
-      "price": 2309.0,
+      "price": 2309.7,
       "hi52": 2330.0,
       "lo52": 1073.9000244140625,
-      "dist_high": -0.9012875536480669,
+      "dist_high": -0.8712446351931358,
       "above200": true,
-      "ret6m": 55.69790964261632,
+      "ret6m": 57.84185901242258,
       "auto_filled": [
         "q_pat_yoy"
       ],
-      "peg": 1.4666642286755354,
+      "peg": 1.4671088464750683,
       "scores": {
         "growth": 25.0,
         "quality": 12.0,
@@ -257,7 +257,7 @@
         "ROE 13%; operating margin change 1.3 pts YoY; cash flow/profit 1.15x; debt/equity 0.27.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 45, forward P/E 31, PEG 1.5.",
-        "Price: -1% from 52-week high; above 200-day average; 6-month return 56%."
+        "Price: -1% from 52-week high; above 200-day average; 6-month return 58%."
       ],
       "note": "Q2 revenue +53.6% YoY; fell 5%; IT sector tailwind weak"
     },
@@ -266,9 +266,9 @@
       "name": "MINDA CORPORATION LTD",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "mcap_cr": 19929.3239296,
-      "pe": 35.061993,
-      "fwd_pe": 34.06721,
+      "mcap_cr": 19817.5391744,
+      "pe": 34.86533,
+      "fwd_pe": 33.876125,
       "roe": 20.021998999999997,
       "de": 0.54689,
       "q_rev_yoy": 42.591965402250935,
@@ -280,16 +280,16 @@
       "opm_chg": null,
       "ocf_pat": 1.875104079933389,
       "ocf_negative": false,
-      "price": 820.1,
+      "price": 815.5,
       "hi52": 829.4000244140625,
       "lo52": 480.8500061035156,
-      "dist_high": -1.1212954111778028,
+      "dist_high": -1.6759131908492875,
       "above200": true,
-      "ret6m": 25.99477173752615,
+      "ret6m": 24.894706295131964,
       "auto_filled": [
         "q_pat_yoy"
       ],
-      "peg": 4.2801783824738475,
+      "peg": 4.256170827591486,
       "scores": {
         "growth": 22.0,
         "quality": 13.6,
@@ -310,7 +310,7 @@
         "ROE 20%; operating margin change n/a YoY; cash flow/profit 1.88x; debt/equity 0.55.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 35, forward P/E 34, PEG 4.3.",
-        "Price: -1% from 52-week high; above 200-day average; 6-month return 26%."
+        "Price: -2% from 52-week high; above 200-day average; 6-month return 25%."
       ],
       "note": "Q2 revenue +42.6%; EV ~35% of new orders; stock fell on results"
     },
@@ -319,9 +319,9 @@
       "name": "TITAN COMPANY LIMITED",
       "sector": "Consumer Cyclical",
       "industry": "Luxury Goods",
-      "mcap_cr": 420763.5070976,
-      "pe": 59.851063,
-      "fwd_pe": 53.522972,
+      "mcap_cr": 425909.9181056,
+      "pe": 60.58311,
+      "fwd_pe": 54.177616,
       "roe": 45.271,
       "de": 2.18562,
       "q_rev_yoy": 23.546564607253508,
@@ -333,39 +333,39 @@
       "opm_chg": null,
       "ocf_pat": 1.1019120835797358,
       "ocf_negative": false,
-      "price": 4742.0,
+      "price": 4800.0,
       "hi52": 5169.2001953125,
-      "lo52": 3844.800048828125,
-      "dist_high": -8.264338372885828,
+      "lo52": 3853.10009765625,
+      "dist_high": -7.142307927003788,
       "above200": true,
-      "ret6m": 8.06992195667707,
+      "ret6m": 8.59974447508853,
       "auto_filled": [
         "q_pat_yoy"
       ],
-      "peg": 3.74053462767734,
+      "peg": 3.78628564721374,
       "scores": {
         "growth": 22.0,
         "quality": 12.3,
-        "valuation": 5.0,
-        "setup": 10.0,
+        "valuation": 4.0,
+        "setup": 8.0,
         "news": 13.0,
         "sector": 10.0
       },
-      "quant_score": 49.3,
-      "total_score": 72,
+      "quant_score": 46.3,
+      "total_score": 69,
       "coverage_pct": 94,
       "manual_overlay_missing": false,
       "flags": [
         "High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings)"
       ],
-      "verdict": "GOOD - buy small / add on dips",
+      "verdict": "WATCH - wait for better price or data",
       "entry_note": "Build in 2-3 tranches over a few weeks.",
       "why": [
         "Latest quarter: revenue 24% YoY, profit 114% YoY; 3-yr CAGR revenue 29%, profit 16%.",
         "ROE 45%; operating margin change n/a YoY; cash flow/profit 1.10x; debt/equity 2.19.",
         "Auto-filled from Screener.in: quarter profit growth.",
-        "Valuation: P/E 60, forward P/E 54, PEG 3.7.",
-        "Price: -8% from 52-week high; above 200-day average; 6-month return 8%."
+        "Valuation: P/E 61, forward P/E 54, PEG 3.8.",
+        "Price: -7% from 52-week high; above 200-day average; 6-month return 9%."
       ],
       "note": "Fell ~4% despite 25% Q2 consumer growth; Nomura Buy"
     },
@@ -374,9 +374,9 @@
       "name": "MANAPPURAM FINANCE LTD",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "mcap_cr": 23192.2089984,
-      "pe": 11.802103,
-      "fwd_pe": 7.7886434,
+      "mcap_cr": 22450.1334016,
+      "pe": 11.872828,
+      "fwd_pe": 7.539432,
       "roe": 12.854,
       "de": 3.81584,
       "q_rev_yoy": 47.790972200850284,
@@ -388,16 +388,16 @@
       "opm_chg": null,
       "ocf_pat": -20.170757912971023,
       "ocf_negative": true,
-      "price": 246.9,
+      "price": 239.0,
       "hi52": 371.8500061035156,
-      "lo52": 251.10000610351562,
-      "dist_high": -33.602260065240394,
+      "lo52": 246.89999389648438,
+      "dist_high": -35.72677260264258,
       "above200": false,
-      "ret6m": -23.16788694241793,
+      "ret6m": -24.996075764043233,
       "auto_filled": [
         "q_pat_yoy"
       ],
-      "peg": 0.05291438741735537,
+      "peg": 0.05323148090909091,
       "scores": {
         "growth": 20.0,
         "quality": 6.0,
@@ -420,7 +420,7 @@
         "ROE 13%; operating margin change n/a YoY.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 12, forward P/E 8, PEG 0.1.",
-        "Price: -34% from 52-week high; below 200-day average; 6-month return -23%."
+        "Price: -36% from 52-week high; below 200-day average; 6-month return -25%."
       ],
       "note": "Dipped ~4% despite strong Q2; gold price/regulation risk"
     },
@@ -429,9 +429,9 @@
       "name": "SWIGGY LIMITED",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "mcap_cr": 55864.1119232,
+      "mcap_cr": 54182.8644864,
       "pe": null,
-      "fwd_pe": -26.522533,
+      "fwd_pe": -25.724329,
       "roe": -26.734,
       "de": 0.14814,
       "q_rev_yoy": 36.144578313253014,
@@ -443,12 +443,12 @@
       "opm_chg": null,
       "ocf_pat": null,
       "ocf_negative": true,
-      "price": 212.99,
+      "price": 206.58,
       "hi52": 416.5,
       "lo52": 174.6999969482422,
-      "dist_high": -48.86194477791116,
+      "dist_high": -50.400960384153656,
       "above200": false,
-      "ret6m": -16.784527235970035,
+      "ret6m": -18.68529914643878,
       "peg": null,
       "scores": {
         "growth": 25.0,
@@ -472,8 +472,8 @@
         "Latest quarter: revenue 36% YoY, profit n/a YoY; 3-yr CAGR revenue 41%, profit n/a.",
         "ROE -27%; operating margin change n/a YoY; cash flow/profit n/a; debt/equity 0.15.",
         "MISSING DATA: latest-quarter profit growth - fill these in watchlist.csv from Screener.in, then re-run (auto-fetch could not get them).",
-        "Valuation: P/E n/a, forward P/E -27, PEG n/a.",
-        "Price: -49% from 52-week high; below 200-day average; 6-month return -17%."
+        "Valuation: P/E n/a, forward P/E -26, PEG n/a.",
+        "Price: -50% from 52-week high; below 200-day average; 6-month return -19%."
       ],
       "note": "Plunged 17% to 52W low; says Instamart losses peaked"
     }
