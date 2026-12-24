@@ -1,10 +1,10 @@
 Symbol,Sector,Score/100,Verdict,Price,From 52W high %,P/E,PEG,Qtr rev YoY %,Qtr profit YoY %,ROE %,Red flags,Data coverage %
-KPIL,Industrials,78,GOOD - buy small / add on dips,1318.2,-10,19,0.6,7,23,15,,94
-KALYANKJIL,Consumer Cyclical,78,GOOD - buy small / add on dips,715.9,-1,46,1.0,31,64,27,,100
-BEL,Industrials,77,GOOD - buy small / add on dips,423.9,-9,48,1.8,27,20,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,94
-HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,576.4,1,68,0.8,36,86,21,,94
-COFORGE,Technology,76,GOOD - buy small / add on dips,2288.0,-2,45,1.5,54,42,13,,100
-MINDACORP,Consumer Cyclical,74,GOOD - buy small / add on dips,814.4,-2,35,4.3,43,68,20,,94
-TITAN,Consumer Cyclical,69,WATCH - wait for better price or data,4845.0,-6,61,3.8,24,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
-MANAPPURAM,Financial Services,64,WATCH - wait for better price or data,257.6,-31,13,0.1,48,223,13,"In a downtrend (below 200-DMA, 6m < -20%)",93
-SWIGGY,Consumer Cyclical,55,AVOID - thesis check needed,206.7,-50,n/a,n/a,36,n/a,-27,Operating cash flow negative; Low data coverage (45%) - verify manually,45
+KPIL,Industrials,78,GOOD - buy small / add on dips,1314.1,-10,19,0.6,7,23,15,,94
+KALYANKJIL,Consumer Cyclical,78,GOOD - buy small / add on dips,717.3,-1,46,1.0,31,64,27,,100
+BEL,Industrials,77,GOOD - buy small / add on dips,412.4,-12,47,1.8,27,20,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,94
+HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,575.4,-0,65,0.8,36,86,21,,94
+COFORGE,Technology,76,GOOD - buy small / add on dips,2180.0,-6,43,1.4,54,42,13,,100
+MINDACORP,Consumer Cyclical,74,GOOD - buy small / add on dips,815.9,-2,35,4.3,43,68,20,,94
+TITAN,Consumer Cyclical,69,WATCH - wait for better price or data,4776.0,-8,60,3.8,24,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
+MANAPPURAM,Financial Services,64,DIP WITH INTACT FUNDAMENTALS - small tranche,260.0,-30,12,0.1,48,223,13,,93
+SWIGGY,Consumer Cyclical,55,AVOID - thesis check needed,205.9,-50,n/a,n/a,36,n/a,-27,Operating cash flow negative; Low data coverage (45%) - verify manually,45
