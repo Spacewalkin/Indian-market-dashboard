@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:37:11+00:00",
+  "generated_at": "2026-12-25T19:23:53+00:00",
   "note": "Research support only. Final decision is the investor's.",
   "stocks": [
     {
@@ -26,7 +26,7 @@
       "lo52": 1018.0999755859375,
       "dist_high": -9.894406335603135,
       "above200": true,
-      "ret6m": -8.717697812884257,
+      "ret6m": -6.014872987328336,
       "auto_filled": [
         "q_pat_yoy"
       ],
@@ -51,7 +51,7 @@
         "ROE 15%; operating margin change n/a YoY; cash flow/profit 1.48x; debt/equity 0.34.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 19, forward P/E 14, PEG 0.6.",
-        "Price: -10% from 52-week high; above 200-day average; 6-month return -9%."
+        "Price: -10% from 52-week high; above 200-day average; 6-month return -6%."
       ],
       "note": "FY27 order inflows above Rs 22000 cr"
     },
@@ -79,7 +79,7 @@
       "lo52": 330.79998779296875,
       "dist_high": -1.171119858904346,
       "above200": true,
-      "ret6m": 92.25408423096808,
+      "ret6m": 90.66985027242737,
       "peg": 1.0046995754770873,
       "scores": {
         "growth": 25.0,
@@ -100,7 +100,7 @@
         "Latest quarter: revenue 31% YoY, profit 64% YoY; 3-yr CAGR revenue 36%, profit 46%.",
         "ROE 27%; operating margin change -0.0 pts YoY; cash flow/profit 0.98x; debt/equity 0.92.",
         "Valuation: P/E 46, forward P/E 35, PEG 1.0.",
-        "Price: -1% from 52-week high; above 200-day average; 6-month return 92%."
+        "Price: -1% from 52-week high; above 200-day average; 6-month return 91%."
       ],
       "note": "Q2 profit +64% but Rs 52 cr one-off duty gain; gapped up 10%"
     },
@@ -128,7 +128,7 @@
       "lo52": 362.0,
       "dist_high": -11.964993221573451,
       "above200": true,
-      "ret6m": -1.809523809523815,
+      "ret6m": -0.2780770951308743,
       "auto_filled": [
         "q_pat_yoy"
       ],
@@ -155,7 +155,7 @@
         "ROE 27%; operating margin change n/a YoY; cash flow/profit 0.25x; debt/equity 0.00.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 47, forward P/E 37, PEG 1.8.",
-        "Price: -12% from 52-week high; above 200-day average; 6-month return -2%."
+        "Price: -12% from 52-week high; above 200-day average; 6-month return -0%."
       ],
       "note": "Defence orders flowing; Rs 909 cr new orders (Nov 9)"
     },
@@ -165,8 +165,8 @@
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
       "mcap_cr": 18772.5299712,
-      "pe": 65.38068,
-      "fwd_pe": 51.273937,
+      "pe": 67.529335,
+      "fwd_pe": 51.42669,
       "roe": 20.555,
       "de": 0.08662,
       "q_rev_yoy": 35.892451255707975,
@@ -180,11 +180,11 @@
       "ocf_negative": false,
       "price": 575.35,
       "hi52": 576.3499755859375,
-      "lo52": 256.8500061035156,
+      "lo52": 257.25,
       "dist_high": -0.1735014536820012,
       "above200": true,
-      "ret6m": 37.020721210545645,
-      "peg": 0.7571928594845148,
+      "ret6m": 38.32190963216764,
+      "peg": 0.7820770641684628,
       "scores": {
         "growth": 23.8,
         "quality": 13.0,
@@ -203,8 +203,8 @@
       "why": [
         "Latest quarter: revenue 36% YoY, profit 86% YoY; 3-yr CAGR revenue 17%, profit n/a.",
         "ROE 21%; operating margin change 4.5 pts YoY; cash flow/profit 0.71x; debt/equity 0.09.",
-        "Valuation: P/E 65, forward P/E 51, PEG 0.8.",
-        "Price: -0% from 52-week high; above 200-day average; 6-month return 37%."
+        "Valuation: P/E 68, forward P/E 51, PEG 0.8.",
+        "Price: -0% from 52-week high; above 200-day average; 6-month return 38%."
       ],
       "note": "Q2 revenue +36%; Ebitda ~2x; brokerages raised targets"
     },
@@ -215,7 +215,7 @@
       "industry": "Information Technology Services",
       "mcap_cr": 96634.5555968,
       "pe": 42.770256,
-      "fwd_pe": 29.007303,
+      "fwd_pe": 29.023237,
       "roe": 13.347000000000001,
       "de": 0.26739999999999997,
       "q_rev_yoy": 53.64007568967234,
@@ -232,7 +232,7 @@
       "lo52": 1073.9000244140625,
       "dist_high": -6.4377682403433445,
       "above200": true,
-      "ret6m": 47.1779686648827,
+      "ret6m": 45.53708288059855,
       "auto_filled": [
         "q_pat_yoy"
       ],
@@ -257,7 +257,7 @@
         "ROE 13%; operating margin change 1.3 pts YoY; cash flow/profit 1.15x; debt/equity 0.27.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 43, forward P/E 29, PEG 1.4.",
-        "Price: -6% from 52-week high; above 200-day average; 6-month return 47%."
+        "Price: -6% from 52-week high; above 200-day average; 6-month return 46%."
       ],
       "note": "Q2 revenue +53.6% YoY; fell 5%; IT sector tailwind weak"
     },
@@ -285,7 +285,7 @@
       "lo52": 480.8500061035156,
       "dist_high": -1.6276855578343796,
       "above200": true,
-      "ret6m": 22.360530134461325,
+      "ret6m": 22.031114237623765,
       "auto_filled": [
         "q_pat_yoy"
       ],
@@ -321,7 +321,7 @@
       "industry": "Luxury Goods",
       "mcap_cr": 423780.3651072,
       "pe": 60.280193,
-      "fwd_pe": 54.11056,
+      "fwd_pe": 53.90673,
       "roe": 45.271,
       "de": 2.18562,
       "q_rev_yoy": 23.546564607253508,
@@ -338,7 +338,7 @@
       "lo52": 3853.10009765625,
       "dist_high": -7.60659638736877,
       "above200": true,
-      "ret6m": 10.933041057907598,
+      "ret6m": 10.458398069731688,
       "auto_filled": [
         "q_pat_yoy"
       ],
@@ -365,7 +365,7 @@
         "ROE 45%; operating margin change n/a YoY; cash flow/profit 1.10x; debt/equity 2.19.",
         "Auto-filled from Screener.in: quarter profit growth.",
         "Valuation: P/E 60, forward P/E 54, PEG 3.8.",
-        "Price: -8% from 52-week high; above 200-day average; 6-month return 11%."
+        "Price: -8% from 52-week high; above 200-day average; 6-month return 10%."
       ],
       "note": "Fell ~4% despite 25% Q2 consumer growth; Nomura Buy"
     },
@@ -375,7 +375,7 @@
       "sector": "Financial Services",
       "industry": "Credit Services",
       "mcap_cr": 24422.7391488,
-      "pe": 12.428298,
+      "pe": 12.916046,
       "fwd_pe": 8.201893,
       "roe": 12.854,
       "de": 3.81584,
@@ -393,11 +393,11 @@
       "lo52": 239.0,
       "dist_high": -30.07933421207981,
       "above200": false,
-      "ret6m": -18.584626575606713,
+      "ret6m": -18.328884870365723,
       "auto_filled": [
         "q_pat_yoy"
       ],
-      "peg": 0.05572191458677686,
+      "peg": 0.05790871863636363,
       "scores": {
         "growth": 20.0,
         "quality": 6.0,
@@ -417,8 +417,8 @@
         "Latest quarter: revenue 48% YoY, profit 223% YoY; 3-yr CAGR revenue 12%, profit -12%.",
         "ROE 13%; operating margin change n/a YoY.",
         "Auto-filled from Screener.in: quarter profit growth.",
-        "Valuation: P/E 12, forward P/E 8, PEG 0.1.",
-        "Price: -30% from 52-week high; below 200-day average; 6-month return -19%."
+        "Valuation: P/E 13, forward P/E 8, PEG 0.1.",
+        "Price: -30% from 52-week high; below 200-day average; 6-month return -18%."
       ],
       "note": "Dipped ~4% despite strong Q2; gold price/regulation risk"
     },
@@ -446,7 +446,7 @@
       "lo52": 174.6999969482422,
       "dist_high": -50.04124359497355,
       "above200": false,
-      "ret6m": -17.578549141727486,
+      "ret6m": -15.671579617731709,
       "peg": null,
       "scores": {
         "growth": 25.0,
@@ -471,7 +471,7 @@
         "ROE -27%; operating margin change n/a YoY; cash flow/profit n/a; debt/equity 0.15.",
         "MISSING DATA: latest-quarter profit growth - fill these in watchlist.csv from Screener.in, then re-run (auto-fetch could not get them).",
         "Valuation: P/E n/a, forward P/E -26, PEG n/a.",
-        "Price: -50% from 52-week high; below 200-day average; 6-month return -18%."
+        "Price: -50% from 52-week high; below 200-day average; 6-month return -16%."
       ],
       "note": "Plunged 17% to 52W low; says Instamart losses peaked"
     }
