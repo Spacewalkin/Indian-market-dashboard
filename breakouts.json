@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 17:57 UTC",
+ "generated": "2026-12-28 21:42 UTC",
  "max_score": 8,
  "count": 58,
  "picks": [
@@ -632,6 +632,30 @@
     "volume": true,
     "strong_close": true,
     "above_50ema": true,
+    "tight_base": false,
+    "rel_strength": true,
+    "not_extended": true,
+    "stop_ok": true,
+    "sector": false
+   },
+   "age": 18,
+   "breakout_level": 393.0,
+   "close": 405.35,
+   "entry": 410.85,
+   "stop": 389.9,
+   "risk_pct": 5.1,
+   "vol_ratio": 2.8,
+   "above50": true,
+   "symbol": "CUPID",
+   "name": "Cupid Ltd.",
+   "industry": "Fast Moving Consumer Goods",
+   "score": 6
+  },
+  {
+   "checks": {
+    "volume": true,
+    "strong_close": true,
+    "above_50ema": true,
     "tight_base": true,
     "rel_strength": true,
     "not_extended": true,
@@ -1177,30 +1201,6 @@
    "symbol": "KOTAKBANK",
    "name": "Kotak Mahindra Bank Ltd.",
    "industry": "Financial Services",
-   "score": 5
-  },
-  {
-   "checks": {
-    "volume": true,
-    "strong_close": true,
-    "above_50ema": true,
-    "tight_base": true,
-    "rel_strength": true,
-    "not_extended": false,
-    "stop_ok": false,
-    "sector": false
-   },
-   "age": 57,
-   "breakout_level": 299.0,
-   "close": 405.35,
-   "entry": 410.85,
-   "stop": 287.4,
-   "risk_pct": 30.0,
-   "vol_ratio": 3.3,
-   "above50": true,
-   "symbol": "CUPID",
-   "name": "Cupid Ltd.",
-   "industry": "Fast Moving Consumer Goods",
    "score": 5
   },
   {
