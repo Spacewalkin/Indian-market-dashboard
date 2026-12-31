@@ -1511,6 +1511,12 @@ function ltView(sym) {
 // ---- Fundamentals scan (fundamentals.json): long-term list and stock view ----
 let FA = null;
 function loadFA() {
+  getJ("/stock-finder/data.json?v=" + Math.floor(Date.now() / 60000)).then(r => {
+    if (!r || !r.stocks) return;
+    SF = {}; r.stocks.forEach(y => SF[y.symbol] = y);
+    const el = document.activeElement;
+    if (FA && (view === "lt" || view === "stock") && !(el && ["INPUT", "TEXTAREA", "SELECT"].includes(el.tagName)) && !document.querySelector("details[open]")) render();
+  });
   getJ("fundamentals.json?v=" + Math.floor(Date.now() / 60000)).then(r => {
     const map = {}; ((r && r.stocks) || []).forEach(x => map[x.sym] = x);
     FA = {map, updated: (r && r.updated) || ""};
@@ -1519,7 +1525,21 @@ function loadFA() {
   });
 }
 const noGrowth = x => x.metrics.rev_cagr == null || x.metrics.pat_cagr == null;
+// Buy only when this scan and Stock Finder agree, with verified and recent data
+let SF = null;
 function faDecision(x) {
+  const d = faBase(x);
+  if (d.grp !== "buy") return d;
+  const wait = why => Object.assign({}, d, {label: "Wait: " + why, cls: "a", grp: "wait"});
+  if (!SF) return wait("Stock Finder data has not loaded");
+  const y = SF[x.sym];
+  if (!y || y.score == null) return wait("Stock Finder has not analysed it yet");
+  if (!y.check || y.check.status !== "Verified") return wait("data not verified (" + (y.check ? y.check.status : "not checked") + ")");
+  if (!(Date.now() - Date.parse(y.asof) <= 10 * 864e5)) return wait("Stock Finder analysis is over 10 days old");
+  if (y.verdict !== "Buy zone") return wait("Stock Finder says " + y.verdict);
+  return Object.assign({}, d, {label: "Buy in parts: both tools agree", cls: "g"});
+}
+function faBase(x) {
   const s = D.stocks[x.sym], dist = s && s.h ? (s.p / s.h - 1) * 100 : x.from_high, nws = recentNews(x.sym, 45);
   const fix = (label, cls, grp) => ({label, cls, grp, nws, dist});
   if (x.verdict === "Not enough data") return fix("Not enough data to judge", "a", "skip");
@@ -1541,7 +1561,7 @@ function faIdeas() {
     <div>${faPillars(x)}</div>${x.flags.length ? "<div>" + x.flags.map(f => '<span class="tag r">' + esc(f) + "</span>").join("") + "</div>" : ""}
     ${nw.map(n => `<div class="nc">${toneTag(n.tone)} ${link(n.t, n.l)}</div>`).join("")}</div>`; };
   const sec = (g, title) => { const l = items.filter(i => i.dec.grp === g).sort((a, b) => (b.x.score || 0) - (a.x.score || 0)); return l.length ? `<h3 style="margin:18px 0 6px">${title} (${l.length}${l.length > 40 ? ", top 40 shown" : ""})</h3>${l.slice(0, 40).map(cell).join("")}` : ""; };
-  const shown = (ltD === "all" || ltD === "buy" ? sec("buy", "Start buying in parts") : "") + (ltD === "all" || ltD === "wait" ? sec("wait", "Wait for a better price or clarity") : "") + (ltD === "skip" ? sec("skip", "Skip for now") : "");
+  const shown = (ltD === "all" || ltD === "buy" ? sec("buy", "Buy: both tools agree") : "") + (ltD === "all" || ltD === "wait" ? sec("wait", "Wait for a better price or clarity") : "") + (ltD === "skip" ? sec("skip", "Skip for now") : "");
   return `<div class="sub">${items.length} stocks · ${cnt("buy")} to start in parts · ${cnt("wait")} to wait on · ${cnt("skip")} to skip. Numbers scanned ${esc(FA.updated)}.</div>
   <div class="chips" style="margin:8px 0">${chip(ltF, "all", "ltF", "All sizes")}${["Large", "Mid", "Small"].map(c => chip(ltF, c + " cap", "ltF", c + " cap")).join("")}</div>
   <div class="chips">${chip(ltD, "all", "ltD", "Buy and wait")}${chip(ltD, "buy", "ltD", "Start buying")}${chip(ltD, "wait", "ltD", "Wait")}${chip(ltD, "skip", "ltD", "Skip")}</div>
