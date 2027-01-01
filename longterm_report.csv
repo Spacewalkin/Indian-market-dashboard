@@ -1,10 +1,10 @@
 Symbol,Sector,Score/100,Verdict,Price,From 52W high %,P/E,PEG,Qtr rev YoY %,Qtr profit YoY %,ROE %,Red flags,Data coverage %
-KALYANKJIL,Consumer Cyclical,79,GOOD - buy small / add on dips,694.8,-4,45,1.0,31,64,27,,100
-HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,582.0,1,68,0.8,36,86,21,,94
-COFORGE,Technology,76,GOOD - buy small / add on dips,2290.0,-2,45,1.5,54,42,13,,100
-KPIL,Industrials,75,GOOD - buy small / add on dips,1275.9,-13,18,0.6,7,23,15,,94
-BEL,Industrials,74,GOOD - buy small / add on dips,406.3,-13,46,1.7,27,20,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,94
-MINDACORP,Consumer Cyclical,74,GOOD - buy small / add on dips,816.2,-2,35,4.3,43,68,20,,94
-TITAN,Consumer Cyclical,72,GOOD - buy small / add on dips,4721.0,-9,60,3.7,24,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
-MANAPPURAM,Financial Services,64,WATCH - wait for better price or data,238.0,-36,12,0.1,48,223,13,"In a downtrend (below 200-DMA, 6m < -20%)",93
-SWIGGY,Consumer Cyclical,55,AVOID - thesis check needed,202.0,-50,n/a,n/a,36,n/a,-27,Operating cash flow negative; Low data coverage (45%) - verify manually,45
+KALYANKJIL,Consumer Cyclical,79,GOOD - buy small / add on dips,695.0,-4,45,1.0,31,64,27,,100
+HONASA,Consumer Defensive,77,GOOD - buy small / add on dips,604.8,4,71,0.8,36,86,21,,94
+COFORGE,Technology,76,GOOD - buy small / add on dips,2271.2,-3,45,1.4,54,42,13,,100
+KPIL,Industrials,75,GOOD - buy small / add on dips,1251.1,-14,18,0.5,7,23,15,,94
+BEL,Industrials,74,GOOD - buy small / add on dips,404.8,-14,46,1.7,27,20,27,Weak cash conversion (cash flow only 0.25x profit) - check why on Screener,94
+MINDACORP,Consumer Cyclical,74,GOOD - buy small / add on dips,803.5,-3,34,4.2,43,68,20,,94
+TITAN,Consumer Cyclical,72,GOOD - buy small / add on dips,4750.0,-8,60,3.7,24,114,45,High debt (D/E 2.2) - check what the debt is made of (lease / gold loans / real borrowings),94
+MANAPPURAM,Financial Services,64,WATCH - wait for better price or data,242.9,-35,12,0.1,48,223,13,"In a downtrend (below 200-DMA, 6m < -20%)",93
+SWIGGY,Consumer Cyclical,55,AVOID - thesis check needed,188.1,-54,n/a,n/a,36,n/a,-27,"Operating cash flow negative; In a downtrend (below 200-DMA, 6m < -20%); Low data coverage (45%) - verify manually",45
